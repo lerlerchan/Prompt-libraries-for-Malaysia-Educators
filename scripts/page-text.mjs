@@ -66,7 +66,7 @@ export const ui = {
         safeText: 'Using AI safely at school',
         who: 'About this library',
         whoText: ['{n} free prompts in English, Bahasa Melayu and Chinese, for teachers in Malaysian primary schools, secondary schools and IGCSE centres. There is nothing to buy and no account to create.',
-            'Made by Ts. Chan Ler-Kuan, co-author of the two free eBooks on this site. This is an independent project, not an official Ministry of Education (KPM) website.']
+            'Made by Asst. Prof. Ts. Dr. Chan Ler-Kuan, co-author of the two free eBooks on this site. This is an independent project, not an official Ministry of Education (KPM) website.']
     },
     bm: {
         html: 'ms', suffix: '-malay', home: 'malay.html', safe: 'safe-use-malay.html', site: 'Perpustakaan Prompt Guru Malaysia',
@@ -76,7 +76,7 @@ export const ui = {
         safeText: 'Guna AI dengan selamat di sekolah',
         who: 'Tentang perpustakaan ini',
         whoText: ['{n} prompt percuma dalam Bahasa Melayu, Inggeris dan Cina, untuk guru sekolah rendah, sekolah menengah dan IGCSE di Malaysia. Tiada bayaran dan tidak perlu buka akaun.',
-            'Dibina oleh Ts. Chan Ler-Kuan, penulis bersama dua eBuku percuma di laman ini. Ini projek bebas, bukan laman rasmi Kementerian Pendidikan Malaysia (KPM).']
+            'Dibina oleh Asst. Prof. Ts. Dr. Chan Ler-Kuan, penulis bersama dua eBuku percuma di laman ini. Ini projek bebas, bukan laman rasmi Kementerian Pendidikan Malaysia (KPM).']
     },
     zh: {
         html: 'zh-Hans', suffix: '-chinese', home: 'chinese.html', safe: 'safe-use-chinese.html', site: '马来西亚教师提示词库',
@@ -86,7 +86,7 @@ export const ui = {
         safeText: '在学校安全使用 AI',
         who: '关于这个提示词库',
         whoText: ['{n} 个免费提示词，有中文、马来文和英文，适合马来西亚的小学、中学、独中和 IGCSE 教师。不收费，也不必开账号。',
-            '由本站两本免费电子书的作者之一 Ts. Chan Ler-Kuan 制作。这是独立项目，不是马来西亚教育部（KPM）的官方网站。']
+            '由本站两本免费电子书的作者之一 Asst. Prof. Ts. Dr. Chan Ler-Kuan 制作。这是独立项目，不是马来西亚教育部（KPM）的官方网站。']
     }
 };
 
@@ -118,5 +118,56 @@ export const example = {
             ['发展活动（30 分钟）', '四人一组，把卡片分成“植物需要的”（阳光、水、二氧化碳、叶绿素）和“植物制造的”（葡萄糖、氧气），再画出有标注的图。'],
             ['巩固（10 分钟）', '每位学生完成句子：“植物在黑暗的房间里不能制造食物，因为……”']],
         note: '这只是初稿，不是完成的教案。请对照 DSKP 核对，并按你的班级调整。', open: '打开这个提示词'
+    }
+};
+
+export const contact = 'lkchan@sc.edu.my';
+
+// Contribution and sponsorship. mail: [subject, body lines]
+export const invite = {
+    en: {
+        heading: 'Help this library grow',
+        give: 'Contribute a prompt',
+        giveText: 'Have a prompt that works in your class? Send it by email. Any subject, level or language is welcome, and so are corrections. No GitHub account needed.',
+        giveRules: ['Send only your own work, with no pupil names or private details.', 'We check it before adding it, and credit you by name if you wish.', 'Published prompts are free for everyone to use and change (MIT licence).'],
+        giveButton: 'Email your prompt',
+        giveMail: ['New prompt for the Prompt Library', ['Prompt title:', 'Subject and level:', 'Language:', 'The prompt:', '', 'Name to show on the site (or "no name"):', 'I wrote this prompt and agree to share it under the MIT licence: yes / no']],
+        github: 'Or contribute on GitHub', guide: '',
+        fund: 'Become a sponsor',
+        fundText: 'The library is free for teachers, and we want to keep it that way. We welcome companies, foundations and individuals who would like to support hosting, new prompts, checking by teachers, or free training.',
+        fundRules: ['Sponsors can be thanked by name on this site.', 'Sponsors do not choose or change the prompts.', 'We do not share teachers\' personal details with sponsors.'],
+        fundButton: 'Email us about sponsorship',
+        fundMail: ['Sponsoring the Prompt Library', ['Name and organisation:', 'What you would like to support:', 'Questions for us:']],
+        short: 'Have a better prompt, or want to sponsor this library?', shortLink: 'Contribute or sponsor'
+    },
+    bm: {
+        heading: 'Bantu perpustakaan ini berkembang',
+        give: 'Sumbang prompt',
+        giveText: 'Ada prompt yang berkesan dalam kelas anda? Hantar melalui e-mel. Semua mata pelajaran, peringkat dan bahasa dialu-alukan, termasuk pembetulan. Tidak perlu akaun GitHub.',
+        giveRules: ['Hantar hasil kerja anda sendiri sahaja, tanpa nama murid atau maklumat peribadi.', 'Kami menyemaknya sebelum disiarkan, dan memaparkan nama anda jika anda mahu.', 'Prompt yang disiarkan bebas digunakan dan diubah oleh semua orang (lesen MIT).'],
+        giveButton: 'E-mel prompt anda',
+        giveMail: ['Prompt baharu untuk Perpustakaan Prompt', ['Tajuk prompt:', 'Mata pelajaran dan peringkat:', 'Bahasa:', 'Prompt:', '', 'Nama untuk dipaparkan di laman (atau "tanpa nama"):', 'Saya menulis prompt ini dan bersetuju berkongsi di bawah lesen MIT: ya / tidak']],
+        github: 'Atau sumbang di GitHub', guide: ' (bahasa Inggeris)',
+        fund: 'Jadi penaja',
+        fundText: 'Perpustakaan ini percuma untuk guru, dan kami mahu mengekalkannya begitu. Kami mengalu-alukan syarikat, yayasan dan individu yang ingin menyokong kos pengehosan, prompt baharu, semakan oleh guru atau latihan percuma.',
+        fundRules: ['Nama penaja boleh dihargai di laman ini.', 'Penaja tidak memilih atau mengubah prompt.', 'Kami tidak berkongsi maklumat peribadi guru dengan penaja.'],
+        fundButton: 'E-mel kami tentang penajaan',
+        fundMail: ['Penajaan Perpustakaan Prompt', ['Nama dan organisasi:', 'Perkara yang ingin disokong:', 'Soalan untuk kami:']],
+        short: 'Ada prompt yang lebih baik, atau ingin menaja perpustakaan ini?', shortLink: 'Sumbang atau taja'
+    },
+    zh: {
+        heading: '一起让提示词库成长',
+        give: '贡献提示词',
+        giveText: '你有在课堂上好用的提示词吗？欢迎用电邮发给我们。任何科目、年级和语言都可以，也欢迎指出错误。不需要 GitHub 账号。',
+        giveRules: ['请只发送自己的作品，不要包含学生姓名或私人资料。', '我们会先核对再发布；如果你愿意，会注明你的名字。', '发布后的提示词，任何人都可以免费使用和修改（MIT 许可证）。'],
+        giveButton: '用电邮发送提示词',
+        giveMail: ['提示词库：新提示词', ['提示词标题：', '科目和年级：', '语言：', '提示词内容：', '', '网站上显示的名字（或“不具名”）：', '这是我写的提示词，我同意以 MIT 许可证分享：是 / 否']],
+        github: '或到 GitHub 贡献', guide: '（英文）',
+        fund: '成为赞助者',
+        fundText: '提示词库对教师免费，我们希望一直如此。欢迎企业、基金会和个人支持网站托管、新提示词、教师审核或免费培训。',
+        fundRules: ['我们可以在网站上列名感谢赞助者。', '赞助者不能选择或更改提示词。', '我们不会把教师的个人资料交给赞助者。'],
+        fundButton: '电邮洽谈赞助',
+        fundMail: ['赞助提示词库', ['姓名和机构：', '想支持的项目：', '想问我们的问题：']],
+        short: '有更好的提示词，或想赞助这个提示词库？', shortLink: '贡献或赞助'
     }
 };
