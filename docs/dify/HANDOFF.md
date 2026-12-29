@@ -2,6 +2,8 @@
 
 For the Claude Code session on K45VD. Written 29 December 2026.
 
+> **Finished 29 December 2026.** The live app passes all 15 test questions. The steps below are kept for reference; where they differ from [SETUP.md](SETUP.md), follow SETUP.md.
+
 ## Goal
 
 The website's chat assistant should find the right prompt in English, Bahasa Melayu or Chinese and give a direct link to it. Done means all 15 test questions pass on the **live** app.
