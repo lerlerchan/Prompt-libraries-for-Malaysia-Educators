@@ -8,6 +8,10 @@ const promptsData = {
             description: "Create comprehensive lesson plans aligned with Malaysian curriculum standards (KSSR/KSSM)",
             prompts: [
                 {
+                    id: "en-lesson-planning-1",
+                    task: "plan",
+                    level: "primary",
+                    exam: [],
                     title: "KSSR Lesson Plan Generator",
                     description: "Generate a complete lesson plan following KSSR format with learning objectives, activities, and assessments",
                     tags: ["KSSR", "Primary", "Planning"],
@@ -27,6 +31,10 @@ Include:
 Make it engaging and interactive for primary school students. Include differentiation strategies for mixed-ability classrooms.`
                 },
                 {
+                    id: "en-lesson-planning-2",
+                    task: "plan",
+                    level: "secondary",
+                    exam: [],
                     title: "KSSM Lesson Plan (Secondary)",
                     description: "Create a KSSM-aligned lesson plan with HOTS questions and 21st century skills",
                     tags: ["KSSM", "Secondary", "HOTS"],
@@ -47,6 +55,10 @@ Components:
 Include formative assessment strategies and technology integration where appropriate.`
                 },
                 {
+                    id: "en-lesson-planning-3",
+                    task: "plan",
+                    level: "",
+                    exam: [],
                     title: "Bahasa Melayu Lesson Plan",
                     description: "Specialized lesson plan for Bahasa Melayu with language skills focus",
                     tags: ["Bahasa Melayu", "Language", "KSSR/KSSM"],
@@ -75,6 +87,10 @@ Pastikan aktiviti sesuai dengan tahap perkembangan murid dan menyeronokkan.`
             description: "Create assessments, rubrics, and grading tools for effective evaluation",
             prompts: [
                 {
+                    id: "en-assessment-1",
+                    task: "questions",
+                    level: "",
+                    exam: ["spm"],
                     title: "HOTS Questions Generator",
                     description: "Generate Higher Order Thinking Skills questions for Malaysian curriculum",
                     tags: ["HOTS", "Assessment", "Critical Thinking"],
@@ -95,6 +111,10 @@ Format each question clearly with:
 - Skills being tested`
                 },
                 {
+                    id: "en-assessment-2",
+                    task: "marking",
+                    level: "",
+                    exam: [],
                     title: "Rubric Creator",
                     description: "Design comprehensive assessment rubrics with clear criteria",
                     tags: ["Rubric", "Assessment", "Criteria"],
@@ -113,6 +133,10 @@ Create a rubric with:
 Make criteria specific, measurable, and age-appropriate. Include both content knowledge and skills (21st century skills where relevant).`
                 },
                 {
+                    id: "en-assessment-3",
+                    task: "questions",
+                    level: "",
+                    exam: [],
                     title: "Differentiated Assessment",
                     description: "Create varied assessment methods for diverse learners",
                     tags: ["Differentiation", "Inclusive", "Assessment"],
@@ -151,6 +175,10 @@ Ensure all assessments measure the same learning objectives but with appropriate
             description: "Resources for special needs students and inclusive education",
             prompts: [
                 {
+                    id: "en-special-education-1",
+                    task: "support",
+                    level: "",
+                    exam: [],
                     title: "IEP Learning Goals",
                     description: "Create Individualized Education Plan goals for special needs students",
                     tags: ["IEP", "Special Needs", "Goals"],
@@ -188,6 +216,10 @@ Develop:
 Make goals SMART (Specific, Measurable, Achievable, Relevant, Time-bound) and aligned with mainstream curriculum where possible.`
                 },
                 {
+                    id: "en-special-education-2",
+                    task: "support",
+                    level: "",
+                    exam: [],
                     title: "Sensory Break Activities",
                     description: "Design sensory activities for students with special needs",
                     tags: ["Sensory", "Autism", "ADHD"],
@@ -218,6 +250,10 @@ Create:
 Activities should be discreet, quick to implement, and suitable for Malaysian classroom context.`
                 },
                 {
+                    id: "en-special-education-3",
+                    task: "support",
+                    level: "",
+                    exam: [],
                     title: "Modified Worksheet Creator",
                     description: "Adapt mainstream worksheets for special needs learners",
                     tags: ["Modification", "Worksheet", "Differentiation"],
@@ -262,6 +298,10 @@ The modified worksheet should still address the same learning objectives but be 
             description: "Templates for effective parent-teacher communication",
             prompts: [
                 {
+                    id: "en-communication-1",
+                    task: "parents",
+                    level: "",
+                    exam: [],
                     title: "Parent Meeting Email (English)",
                     description: "Professional email to request parent meeting",
                     tags: ["Email", "Meeting", "Professional"],
@@ -283,6 +323,10 @@ Tone: Professional, caring, solution-focused
 Length: Keep it concise (under 200 words)`
                 },
                 {
+                    id: "en-communication-2",
+                    task: "marking",
+                    level: "",
+                    exam: [],
                     title: "Student Progress Report Comment",
                     description: "Constructive and encouraging report card comments",
                     tags: ["Report Card", "Comments", "Feedback"],
@@ -307,6 +351,10 @@ Create a balanced comment (80-120 words) that:
 Make it personal, specific, and constructive - avoid generic phrases.`
                 },
                 {
+                    id: "en-communication-3",
+                    task: "parents",
+                    level: "",
+                    exam: [],
                     title: "Trilingual Parent Notice",
                     description: "Important notices in English, BM, and Chinese",
                     tags: ["Multilingual", "Notice", "Announcement"],
@@ -339,6 +387,10 @@ Keep each language version concise and ensure all three versions convey the same
             description: "Science, Technology, Engineering, and Mathematics activities",
             prompts: [
                 {
+                    id: "en-stem-1",
+                    task: "plan",
+                    level: "",
+                    exam: [],
                     title: "Science Experiment Lesson",
                     description: "Design a hands-on science experiment with local materials",
                     tags: ["Science", "Experiment", "Hands-on"],
@@ -380,6 +432,10 @@ Requirements:
 Make it engaging, safe, and aligned with Malaysian science curriculum.`
                 },
                 {
+                    id: "en-stem-2",
+                    task: "plan",
+                    level: "",
+                    exam: [],
                     title: "Coding Activity (Unplugged)",
                     description: "Teach coding concepts without computers",
                     tags: ["Coding", "Computational Thinking", "Unplugged"],
@@ -418,6 +474,10 @@ Design:
 Make it fun, interactive, and suitable for classrooms without extensive tech infrastructure.`
                 },
                 {
+                    id: "en-stem-3",
+                    task: "plan",
+                    level: "",
+                    exam: [],
                     title: "Math Problem-Solving (Real-World)",
                     description: "Create contextual math problems based on Malaysian scenarios",
                     tags: ["Mathematics", "Problem-Solving", "Contextual"],
@@ -465,6 +525,10 @@ Include visual aids or diagrams where helpful.`
             description: "ESL/EFL activities and resources for Malaysian classrooms",
             prompts: [
                 {
+                    id: "en-english-language-1",
+                    task: "questions",
+                    level: "",
+                    exam: [],
                     title: "ESL Reading Comprehension",
                     description: "Create age-appropriate reading passages with questions",
                     tags: ["Reading", "Comprehension", "ESL"],
@@ -503,6 +567,10 @@ Requirements:
 Suitable for Malaysian English proficiency levels, considering mixed-ability classrooms.`
                 },
                 {
+                    id: "en-english-language-2",
+                    task: "plan",
+                    level: "",
+                    exam: [],
                     title: "Grammar Games & Activities",
                     description: "Fun, interactive grammar practice activities",
                     tags: ["Grammar", "Games", "Interactive"],
@@ -548,6 +616,10 @@ Activities should be:
 - Fun and memorable!`
                 },
                 {
+                    id: "en-english-language-3",
+                    task: "plan",
+                    level: "",
+                    exam: [],
                     title: "Writing Skills Worksheet",
                     description: "Structured writing practice with scaffolding",
                     tags: ["Writing", "Composition", "Skills"],
@@ -601,6 +673,10 @@ Provide scaffolding for weaker students while allowing strong writers to excel.`
             description: "Strategies for effective classroom management and behavior",
             prompts: [
                 {
+                    id: "en-classroom-management-1",
+                    task: "class",
+                    level: "",
+                    exam: [],
                     title: "Positive Behavior System",
                     description: "Design a rewards system for encouraging good behavior",
                     tags: ["Behavior", "Rewards", "Positive"],
@@ -649,6 +725,10 @@ Create:
 Make it culturally appropriate for Malaysian classrooms and sustainable long-term.`
                 },
                 {
+                    id: "en-classroom-management-2",
+                    task: "class",
+                    level: "",
+                    exam: [],
                     title: "Classroom Rules & Expectations",
                     description: "Develop clear classroom rules with student input",
                     tags: ["Rules", "Expectations", "Community"],
@@ -699,6 +779,10 @@ Create:
 Keep it positive, clear, and consistent with school-wide policies.`
                 },
                 {
+                    id: "en-classroom-management-3",
+                    task: "class",
+                    level: "",
+                    exam: [],
                     title: "Attention-Getting Strategies",
                     description: "Creative ways to get students' attention quickly",
                     tags: ["Attention", "Transitions", "Management"],
@@ -751,6 +835,10 @@ Some strategies should be calm/quiet and others energizing, for different needs 
             description: "Integrate technology and digital tools into teaching",
             prompts: [
                 {
+                    id: "en-digital-tools-1",
+                    task: "plan",
+                    level: "",
+                    exam: [],
                     title: "Google Classroom Activity",
                     description: "Design an interactive activity using Google Classroom",
                     tags: ["Google Classroom", "Digital", "Interactive"],
@@ -801,6 +889,10 @@ Components:
 Practical for Malaysian schools with varying levels of tech infrastructure.`
                 },
                 {
+                    id: "en-digital-tools-2",
+                    task: "plan",
+                    level: "",
+                    exam: [],
                     title: "Virtual Field Trip Plan",
                     description: "Plan an educational virtual field trip",
                     tags: ["Virtual", "Field Trip", "Exploration"],
@@ -864,6 +956,10 @@ Include specific links and resources. Consider bandwidth limitations in some Mal
             description: "Create visual infographics using NanoBanana Pro to explain concepts and generate educational diagrams",
             prompts: [
                 {
+                    id: "en-infographic-generation-1",
+                    task: "visuals",
+                    level: "",
+                    exam: [],
                     title: "Solar Energy System Infographic",
                     description: "Create a flat lay style infographic explaining how solar energy works with visual flow (by DeepMind)",
                     tags: ["Science", "Visual", "Infographic", "Energy"],
@@ -872,6 +968,10 @@ Include specific links and resources. Consider bandwidth limitations in some Mal
                     imageCredit: "Image by DeepMind"
                 },
                 {
+                    id: "en-infographic-generation-2",
+                    task: "visuals",
+                    level: "",
+                    exam: [],
                     title: "Flowchart Generation Template",
                     description: "Create a clear flowchart infographic for any process or concept",
                     tags: ["Process", "Flowchart", "Visual"],
@@ -891,6 +991,10 @@ Requirements:
 Make it visually engaging and easy to follow, suitable for classroom display or digital learning.`
                 },
                 {
+                    id: "en-infographic-generation-3",
+                    task: "visuals",
+                    level: "",
+                    exam: [],
                     title: "Mind Map Generation",
                     description: "Create a mind map infographic with central concept and branching ideas",
                     tags: ["Mind Map", "Brainstorming", "Concept"],
@@ -910,6 +1014,10 @@ Requirements:
 The mind map should help visualize how different ideas connect to the main concept, perfect for studying or class presentation.`
                 },
                 {
+                    id: "en-infographic-generation-4",
+                    task: "visuals",
+                    level: "",
+                    exam: [],
                     title: "Comparison Chart Infographic",
                     description: "Create a visual comparison between two or more concepts",
                     tags: ["Comparison", "Chart", "Analysis"],
@@ -942,6 +1050,10 @@ The comparison should make it easy for students to understand the key difference
             description: "Support understanding, pupil readiness and early intervention for the national standardised Year 4 assessment. Covers Bahasa Melayu, Bahasa Inggeris, Mathematics and Science, plus Bahasa Cina in SJKC or Bahasa Tamil in SJKT.",
             prompts: [
                 {
+                    id: "en-mpt4-01",
+                    task: "admin",
+                    level: "primary",
+                    exam: ["mpt4"],
                     title: "Understanding MPT4 and Its Instruments",
                     description: "Turn public guidance into a practical staff briefing with an evidence trail.",
                     tags: ["MPT4", "Guidance", "Year 4", "Assessment"],
@@ -954,6 +1066,10 @@ Use synthetic or aggregate data only; never include student names, IC numbers or
 Reference: Matriks Pembelajaran FAQ (Lembaga Peperiksaan), Q1–5, Q8, Q10; Panduan Pengurusan Matriks Pembelajaran (Management Guide), sections 4, 6.`
                 },
                 {
+                    id: "en-mpt4-02",
+                    task: "admin",
+                    level: "primary",
+                    exam: ["mpt4"],
                     title: "Reading the MPT4 Management Guide",
                     description: "Extract role-specific duties and unresolved questions from public management guidance.",
                     tags: ["MPT4", "Management", "Roles", "Year 4"],
@@ -966,6 +1082,10 @@ Use synthetic or aggregate data only; never include student names, IC numbers or
 Reference: Panduan Pengurusan Matriks Pembelajaran (Management Guide), sections 5, 7–12.`
                 },
                 {
+                    id: "en-mpt4-03",
+                    task: "plan",
+                    level: "primary",
+                    exam: ["mpt4"],
                     title: "Calm and Meaningful Pupil Preparation",
                     description: "Build confidence through broad learning routines without predicted-test drilling.",
                     tags: ["MPT4", "Readiness", "Wellbeing", "Literacy"],
@@ -978,6 +1098,10 @@ Use synthetic or aggregate data only; never include student names, IC numbers or
 Reference: Matriks Pembelajaran FAQ (Lembaga Peperiksaan), Q1–3; Penataran Matriks Pembelajaran (briefing slides), slide 5.`
                 },
                 {
+                    id: "en-mpt4-04",
+                    task: "questions",
+                    level: "primary",
+                    exam: ["mpt4"],
                     title: "Original Literacy Diagnostic Activities",
                     description: "Create short reading and writing tasks that reveal support needs.",
                     tags: ["MPT4", "Literacy", "Diagnostic", "Original Items"],
@@ -990,6 +1114,10 @@ Use synthetic or aggregate data only; never include student names, IC numbers or
 Reference: Matriks Pembelajaran FAQ (Lembaga Peperiksaan), Q3, Q10.`
                 },
                 {
+                    id: "en-mpt4-05",
+                    task: "questions",
+                    level: "primary",
+                    exam: ["mpt4"],
                     title: "Original Numeracy Diagnostic Activities",
                     description: "Use original problems to uncover reasoning and common numeracy misconceptions.",
                     tags: ["MPT4", "Numeracy", "Reasoning", "Diagnostic"],
@@ -1002,6 +1130,10 @@ Use synthetic or aggregate data only; never include student names, IC numbers or
 Reference: Matriks Pembelajaran FAQ (Lembaga Peperiksaan), Q3, Q10.`
                 },
                 {
+                    id: "en-mpt4-06",
+                    task: "support",
+                    level: "primary",
+                    exam: ["mpt4"],
                     title: "From Results to Early Intervention",
                     description: "Turn safe summary evidence into a monitored remedial and enrichment plan.",
                     tags: ["MPT4", "Intervention", "Remediation", "Enrichment"],
@@ -1014,6 +1146,10 @@ Use synthetic or aggregate data only; never include student names, IC numbers or
 Reference: Matriks Pembelajaran FAQ (Lembaga Peperiksaan), Q3, Q14; Panduan Pengurusan Matriks Pembelajaran (Management Guide), sections 9.2, 11.6.`
                 },
                 {
+                    id: "en-mpt4-07",
+                    task: "parents",
+                    level: "primary",
+                    exam: ["mpt4"],
                     title: "Explaining MPT4 to Parents",
                     description: "Draft a reassuring family briefing with practical home support.",
                     tags: ["MPT4", "Parents", "Communication", "Home Support"],
@@ -1026,6 +1162,10 @@ Use synthetic or aggregate data only; never include student names, IC numbers or
 Reference: Matriks Pembelajaran FAQ (Lembaga Peperiksaan), Q3–4, Q9, Q17.`
                 },
                 {
+                    id: "en-mpt4-08",
+                    task: "admin",
+                    level: "primary",
+                    exam: ["mpt4"],
                     title: "School MPT4 Operations Planner",
                     description: "Prepare a source-linked operational schedule for school review.",
                     tags: ["MPT4", "School Planning", "Schedule", "Quality Assurance"],
@@ -1046,6 +1186,10 @@ Reference: Jadual Matriks Pembelajaran Tahun 4 2026 (timetable); Matriks Pembela
             description: "Reusable support for Mathematics, English as a Second Language, Biology, Chemistry and Physics. Teachers supply verified syllabus details for every task.",
             prompts: [
                 {
+                    id: "en-igcse-01",
+                    task: "plan",
+                    level: "secondary",
+                    exam: ["igcse"],
                     title: "Verified Syllabus to Teaching Sequence",
                     description: "Map verified requirements to a manageable teaching sequence.",
                     tags: ["IGCSE", "Syllabus", "Planning", "Secondary"],
@@ -1056,6 +1200,10 @@ Plan [Number of Lessons] lessons on [Topic] using [Available Minutes and Resourc
 Use synthetic or aggregate data only; never include student names, IC numbers or personal records. Create original questions only; do not copy past papers or textbook text. If official details are missing, say UNVERIFIED and ask the teacher before proceeding with dependent work. End with a reminder that the teacher must review accuracy, suitability and alignment before use.`
                 },
                 {
+                    id: "en-igcse-02",
+                    task: "plan",
+                    level: "secondary",
+                    exam: ["igcse"],
                     title: "Concept and Language Scaffolds",
                     description: "Build access to subject concepts and vocabulary without reducing the learning goal.",
                     tags: ["IGCSE", "Vocabulary", "Scaffolding", "Differentiation"],
@@ -1066,6 +1214,10 @@ For [Topic], use [Aggregate Language Needs] and [Preferred Support Language] to 
 Use synthetic or aggregate data only; never include student names, IC numbers or personal records. Create original questions only; do not copy past papers or textbook text. If official details are missing, say UNVERIFIED and ask the teacher before proceeding with dependent work. End with a reminder that the teacher must review accuracy, suitability and alignment before use.`
                 },
                 {
+                    id: "en-igcse-03",
+                    task: "questions",
+                    level: "secondary",
+                    exam: ["igcse"],
                     title: "Misconception Diagnostic Questions",
                     description: "Probe reasoning with original questions and useful follow-up prompts.",
                     tags: ["IGCSE", "Diagnostic", "Misconceptions", "Reasoning"],
@@ -1076,6 +1228,10 @@ Create [Number of Questions] diagnostic questions for [Topic and Prerequisites].
 Use synthetic or aggregate data only; never include student names, IC numbers or personal records. Create original questions only; do not copy past papers or textbook text. If official details are missing, say UNVERIFIED and ask the teacher before proceeding with dependent work. End with a reminder that the teacher must review accuracy, suitability and alignment before use.`
                 },
                 {
+                    id: "en-igcse-04",
+                    task: "questions",
+                    level: "secondary",
+                    exam: ["igcse"],
                     title: "Original Assessment Task Builder",
                     description: "Draft practice tasks linked to teacher-verified assessment requirements.",
                     tags: ["IGCSE", "Assessment", "Original Tasks", "Alignment"],
@@ -1086,6 +1242,10 @@ Draft [Number of Tasks] tasks on [Topic] for [Intended Classroom Use]. Map each 
 Use synthetic or aggregate data only; never include student names, IC numbers or personal records. Create original questions only; do not copy past papers or textbook text. If official details are missing, say UNVERIFIED and ask the teacher before proceeding with dependent work. End with a reminder that the teacher must review accuracy, suitability and alignment before use.`
                 },
                 {
+                    id: "en-igcse-05",
+                    task: "plan",
+                    level: "secondary",
+                    exam: ["igcse"],
                     title: "Investigation and Evidence Tasks",
                     description: "Adapt an evidence-based inquiry to the selected subject and available resources.",
                     tags: ["IGCSE", "Inquiry", "Evidence", "Classroom Tasks"],
@@ -1096,6 +1256,10 @@ Design an inquiry on [Topic] using [Available Resources] and [Teacher-Approved S
 Use synthetic or aggregate data only; never include student names, IC numbers or personal records. Create original questions only; do not copy past papers or textbook text. If official details are missing, say UNVERIFIED and ask the teacher before proceeding with dependent work. End with a reminder that the teacher must review accuracy, suitability and alignment before use.`
                 },
                 {
+                    id: "en-igcse-06",
+                    task: "marking",
+                    level: "secondary",
+                    exam: ["igcse"],
                     title: "Draft Marking and Moderation Pack",
                     description: "Compare synthetic responses against supplied criteria to improve marking consistency.",
                     tags: ["IGCSE", "Marking", "Moderation", "Synthetic Responses"],
@@ -1106,6 +1270,10 @@ Use [Teacher-Written Original Task] and [Verified Criteria or Teacher Draft] to 
 Use synthetic or aggregate data only; never include student names, IC numbers or personal records. Create original questions only; do not copy past papers or textbook text. If official details are missing, say UNVERIFIED and ask the teacher before proceeding with dependent work. End with a reminder that the teacher must review accuracy, suitability and alignment before use.`
                 },
                 {
+                    id: "en-igcse-07",
+                    task: "marking",
+                    level: "secondary",
+                    exam: ["igcse"],
                     title: "Feedback and Improvement Cycle",
                     description: "Turn response patterns into specific feedback and a second attempt.",
                     tags: ["IGCSE", "Feedback", "Revision", "Learner Reflection"],
@@ -1116,6 +1284,10 @@ Use [Synthetic Response or Aggregate Error Patterns], [Original Task] and [Verif
 Use synthetic or aggregate data only; never include student names, IC numbers or personal records. Create original questions only; do not copy past papers or textbook text. If official details are missing, say UNVERIFIED and ask the teacher before proceeding with dependent work. End with a reminder that the teacher must review accuracy, suitability and alignment before use.`
                 },
                 {
+                    id: "en-igcse-08",
+                    task: "plan",
+                    level: "secondary",
+                    exam: ["igcse"],
                     title: "Coverage Audit and Targeted Revision",
                     description: "Check curriculum coverage and prioritise revision from aggregate evidence.",
                     tags: ["IGCSE", "Coverage", "Revision", "Analysis"],
@@ -1134,6 +1306,10 @@ Use synthetic or aggregate data only; never include student names, IC numbers or
             description: "Year 5 planning, original items and follow-up for Bahasa Melayu, Bahasa Inggeris, Bahasa Cina, Mathematics and Science, using teacher-verified requirements.",
             prompts: [
                 {
+                    id: "en-uasa-01",
+                    task: "questions",
+                    level: "primary",
+                    exam: ["uasa"],
                     title: "Year 5 Item Specification Table",
                     description: "Build a JSI draft with traceable coverage and totals.",
                     tags: ["UASA", "JSI", "Coverage", "Year 5"],
@@ -1144,6 +1320,10 @@ Build a Jadual Spesifikasi Item (JSI) for [Topics Taught] using [Teacher-Verifie
 Use synthetic or aggregate data only; never include student names, IC numbers or personal records. Create original questions only; do not copy past papers or textbook text. If official details are missing, say UNVERIFIED and ask the teacher before proceeding with dependent work. End with a reminder that the teacher must review accuracy, suitability and alignment before use.`
                 },
                 {
+                    id: "en-uasa-02",
+                    task: "questions",
+                    level: "primary",
+                    exam: ["uasa"],
                     title: "Questions by Cognitive Demand",
                     description: "Write original questions with a reasoned cognitive-level mapping.",
                     tags: ["UASA", "Question Writing", "Cognitive Levels", "Original Items"],
@@ -1154,6 +1334,10 @@ Use [Approved JSI Draft] and [Topic] to write [Number of Questions] original ite
 Use synthetic or aggregate data only; never include student names, IC numbers or personal records. Create original questions only; do not copy past papers or textbook text. If official details are missing, say UNVERIFIED and ask the teacher before proceeding with dependent work. End with a reminder that the teacher must review accuracy, suitability and alignment before use.`
                 },
                 {
+                    id: "en-uasa-03",
+                    task: "questions",
+                    level: "primary",
+                    exam: ["uasa"],
                     title: "Paper Review and Coverage Audit",
                     description: "Review a teacher-written draft for coverage, clarity and consistency.",
                     tags: ["UASA", "Paper Review", "Coverage", "Quality"],
@@ -1164,6 +1348,10 @@ Review [Teacher-Written Original Paper] against [Approved JSI] and [Topics Taugh
 Use synthetic or aggregate data only; never include student names, IC numbers or personal records. Create original questions only; do not copy past papers or textbook text. If official details are missing, say UNVERIFIED and ask the teacher before proceeding with dependent work. End with a reminder that the teacher must review accuracy, suitability and alignment before use.`
                 },
                 {
+                    id: "en-uasa-04",
+                    task: "questions",
+                    level: "primary",
+                    exam: ["uasa"],
                     title: "Targeted Year 5 Practice",
                     description: "Provide focused practice with scaffolds and a fresh progress check.",
                     tags: ["UASA", "Practice", "Differentiation", "Skills"],
@@ -1174,6 +1362,10 @@ Using [Aggregate Skill Gaps], prepare [Number of Tasks] tasks on [Topic] for [Av
 Use synthetic or aggregate data only; never include student names, IC numbers or personal records. Create original questions only; do not copy past papers or textbook text. If official details are missing, say UNVERIFIED and ask the teacher before proceeding with dependent work. End with a reminder that the teacher must review accuracy, suitability and alignment before use.`
                 },
                 {
+                    id: "en-uasa-05",
+                    task: "marking",
+                    level: "primary",
+                    exam: ["uasa"],
                     title: "Draft Year 5 Marking Scheme",
                     description: "Prepare transparent answer guidance for teacher-written questions.",
                     tags: ["UASA", "Marking Scheme", "Answers", "Consistency"],
@@ -1184,6 +1376,10 @@ For [Teacher-Written Original Questions], use [Verified Mark Allocations and Cri
 Use synthetic or aggregate data only; never include student names, IC numbers or personal records. Create original questions only; do not copy past papers or textbook text. If official details are missing, say UNVERIFIED and ask the teacher before proceeding with dependent work. End with a reminder that the teacher must review accuracy, suitability and alignment before use.`
                 },
                 {
+                    id: "en-uasa-06",
+                    task: "marking",
+                    level: "primary",
+                    exam: ["uasa"],
                     title: "Rubric Moderation with Synthetic Responses",
                     description: "Test a draft rubric through contrasting synthetic responses and discussion.",
                     tags: ["UASA", "Rubric", "Moderation", "Synthetic Data"],
@@ -1194,6 +1390,10 @@ Use [Teacher-Written Original Task] and [Verified Rubric or Teacher Draft]. Crea
 Use synthetic or aggregate data only; never include student names, IC numbers or personal records. Create original questions only; do not copy past papers or textbook text. If official details are missing, say UNVERIFIED and ask the teacher before proceeding with dependent work. End with a reminder that the teacher must review accuracy, suitability and alignment before use.`
                 },
                 {
+                    id: "en-uasa-07",
+                    task: "marking",
+                    level: "primary",
+                    exam: ["uasa"],
                     title: "Post-Test Analysis and Follow-Up",
                     description: "Translate aggregate item results into a balanced follow-up plan.",
                     tags: ["UASA", "Analysis", "Remediation", "Enrichment"],
@@ -1204,6 +1404,10 @@ Analyse [Synthetic or Aggregate Item Results with Denominators] using [Item-to-S
 Use synthetic or aggregate data only; never include student names, IC numbers or personal records. Create original questions only; do not copy past papers or textbook text. If official details are missing, say UNVERIFIED and ask the teacher before proceeding with dependent work. End with a reminder that the teacher must review accuracy, suitability and alignment before use.`
                 },
                 {
+                    id: "en-uasa-08",
+                    task: "parents",
+                    level: "primary",
+                    exam: ["uasa"],
                     title: "Feedback and Parent Letter",
                     description: "Draft constructive feedback and a family letter from safe learning summaries.",
                     tags: ["UASA", "Feedback", "Parents", "Home Learning"],
@@ -1214,6 +1418,147 @@ Using [Synthetic Learning Profile], [Preferred Language] and [School Contact Rol
 Use synthetic or aggregate data only; never include student names, IC numbers or personal records. Create original questions only; do not copy past papers or textbook text. If official details are missing, say UNVERIFIED and ask the teacher before proceeding with dependent work. End with a reminder that the teacher must review accuracy, suitability and alignment before use.
 
 Reference: Matriks Pembelajaran FAQ (Lembaga Peperiksaan), Q9 (Matriks Pembelajaran exemption scope).`
+                }
+            ]
+        },
+        {
+            id: "school-admin",
+            name: "School Administration",
+            description: "Meeting minutes, reports, official letters, school calendar and proposals",
+            prompts: [
+                {
+                    id: "en-admin-minit-mesyuarat",
+                    task: "admin",
+                    level: "",
+                    exam: [],
+                    title: "School Meeting Minutes",
+                    description: "Turn rough meeting notes into formal minutes with actions and due dates.",
+                    tags: ["Meeting Minutes","Administration","Documents"],
+                    prompt: `You are the secretary for a meeting at a Malaysian school. Turn the notes below into formal minutes in [Language].
+
+Meeting: [Meeting Name]
+Meeting number: [Number and Year]
+Date, time and venue: [Date, Time, Venue]
+Chairperson: [Chairperson's Position]
+Notes: [Paste Meeting Notes]
+
+Structure:
+1. Attendance, apologies and others present
+2. Chairperson's remarks
+3. Confirmation of previous minutes
+4. Matters arising
+5. Items discussed, with numbered paragraphs (for example 5.1, 5.2)
+6. Any other business
+7. Adjournment
+
+For each decision, state the action, the position responsible and the due date. End with a short table of all actions, and spaces for "Prepared by" and "Confirmed by".
+
+Do not invent facts, names, dates or figures. Where something is missing, write "TO BE CONFIRMED" and list your questions for me at the end. Use roles or positions, not IC numbers, phone numbers or pupils' personal details.`
+                },
+                {
+                    id: "en-admin-opr",
+                    task: "admin",
+                    level: "",
+                    exam: [],
+                    title: "One Page Report (OPR)",
+                    description: "Write a school activity report that fits one A4 page with photos.",
+                    tags: ["OPR","Report","Activities"],
+                    prompt: `Write a One Page Report (OPR) in [Language] for the school activity below. Keep it under 200 words so it fits one A4 page with photos.
+
+Programme: [Programme Name]
+Date, time and venue: [Date, Time, Venue]
+Organised by: [Unit or Panel]
+Participants: [Target Group and Number]
+What happened: [Activity Summary]
+Results or feedback: [Observed Results]
+
+Sections:
+1. Programme details (table)
+2. Objectives (2 to 3)
+3. Activity summary
+4. Impact, based only on the information given
+5. Strengths, weaknesses and suggested improvements
+6. Captions for 4 photos
+7. Spaces for "Prepared by" and "Confirmed by"
+
+Do not invent facts, names, dates or figures. Where something is missing, write "TO BE CONFIRMED" and list your questions for me at the end. Use roles or positions, not IC numbers, phone numbers or pupils' personal details.`
+                },
+                {
+                    id: "en-admin-surat-rasmi",
+                    task: "admin",
+                    level: "",
+                    exam: [],
+                    title: "Official School Letter",
+                    description: "Draft a formal letter to parents, the PPD or an outside agency.",
+                    tags: ["Official Letter","Parents","PPD"],
+                    prompt: `Draft an official letter from a Malaysian school in [Language].
+
+Recipient: [Recipient, e.g. Year 5 Parents, PPD, Agency]
+Subject: [Letter Subject]
+Purpose: [Purpose]
+Key details: [Date, Time, Venue, Cost]
+Action needed and deadline: [Action and Deadline]
+
+Use the Malaysian official letter format: space for reference number and date, recipient's address, salutation, subject line in capitals, numbered paragraphs from the second paragraph, closing and signature space. Leave the reference number and motto blank for the school to fill in.
+
+After the letter, write a short version (80 words or fewer) for WhatsApp or Telegram.
+
+Do not invent facts, names, dates or figures. Where something is missing, write "TO BE CONFIRMED" and list your questions for me at the end. Use roles or positions, not IC numbers, phone numbers or pupils' personal details.`
+                },
+                {
+                    id: "en-admin-takwim",
+                    task: "admin",
+                    level: "",
+                    exam: [],
+                    title: "School Calendar Planner",
+                    description: "Build the school calendar and spot programmes that clash.",
+                    tags: ["Calendar","Planning","Schedule"],
+                    prompt: `Help me build the school calendar (takwim) for [Period, e.g. January to June].
+
+Confirmed holidays and examination dates: [List of Confirmed Dates]
+Planned programmes: [Programmes and Proposed Dates]
+Limits to follow: [Limits, e.g. no programmes in examination weeks]
+
+Prepare:
+1. A table by month: date, day, programme, unit in charge, target group
+2. Programmes that clash or sit too close together, with other dates to consider
+3. A preparation checklist for each major programme: 4 weeks, 2 weeks and 3 days before
+
+Use only the holiday and examination dates I give you. Do not guess public or school holidays.
+
+Do not invent facts, names, dates or figures. Where something is missing, write "TO BE CONFIRMED" and list your questions for me at the end. Use roles or positions, not IC numbers, phone numbers or pupils' personal details.`
+                },
+                {
+                    id: "en-admin-kertas-kerja",
+                    task: "admin",
+                    level: "",
+                    exam: [],
+                    title: "Programme Proposal (Kertas Kerja)",
+                    description: "Prepare a full proposal for approval of a school programme.",
+                    tags: ["Proposal","Programme","Budget"],
+                    prompt: `Prepare a school programme proposal (kertas kerja) in [Language] for approval by [Approving Party].
+
+Programme: [Programme Name]
+Purpose: [Purpose]
+Target group: [Target Group and Number]
+Date and venue: [Date and Venue]
+Estimated costs: [Items and Prices]
+Source of funds: [Source of Funds]
+
+Contents:
+1. Title and purpose
+2. Background
+3. Measurable objectives
+4. Implementation details and programme schedule
+5. Committee by position
+6. Budget table with a checked total
+7. Risks, pupil safety and control measures
+8. How the programme will be evaluated
+9. Closing and approval space
+
+Show how you calculated the budget total so I can check it.
+
+Do not invent facts, names, dates or figures. Where something is missing, write "TO BE CONFIRMED" and list your questions for me at the end. Use roles or positions, not IC numbers, phone numbers or pupils' personal details.`
                 }
             ]
         }

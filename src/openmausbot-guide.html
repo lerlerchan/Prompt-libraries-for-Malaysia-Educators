@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpenMausBot Guide for Teachers, with a Free API Key</title>
+    <meta name="description" content="Set up OpenMausBot for school work with a free OpenRouter API key: lesson plans, meeting minutes and quizzes. Steps for Malaysian teachers.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container">
+            <a class="site-name" href="index.html">Malaysian Teachers Prompt Library</a>
+            <nav class="lang-nav" aria-label="Language">
+                <a href="openmausbot-guide.html" lang="en" aria-current="true">English</a>
+                <a href="openmausbot-guide-malay.html" lang="ms">Bahasa Melayu</a>
+                <a href="openmausbot-guide-chinese.html" lang="zh-Hans">中文</a>
+            </nav>
+            <nav class="site-nav" aria-label="Main">
+                <a href="index.html">Prompts</a>
+                <a href="index.html#ebook">Free eBook</a>
+                <a href="chatbot-guide.html">Build a chatbot</a>
+                <a href="openmausbot-guide.html" aria-current="page">OpenMausBot</a>
+                <a href="safe-use.html">Safe use</a>
+                <a href="skills.html">Offline tools</a>
+                <a href="references.html">Resources</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-head">
+        <div class="container">
+            <h1>OpenMausBot: your own team of AI helpers</h1>
+            <p>A free, open-source app where each chat is a separate AI bot with its own job. This guide connects it to free AI models, so you pay nothing to start.</p>
+        </div>
+    </div>
+
+    <main class="main-content" id="main">
+        <div class="container">
+            <section class="references-section">
+                <h2>Is it right for you?</h2>
+                <div class="reference-category">
+                    <p>OpenMausBot (also called MausBot) runs on your own computer. You make one bot for lesson plans, another for meeting minutes, and so on. Each one keeps its own instructions, so you do not have to explain the job again.</p>
+                    <ul>
+                        <li>You need a Windows 10 (64-bit), Mac or Ubuntu computer and an internet connection.</li>
+                        <li>You need about 20 minutes and an email address.</li>
+                        <li>If you only want to copy a prompt now and then, the <a href="index.html">prompt library</a> is enough.</li>
+                        <li>If you want a chatbot that pupils or parents can open on a phone, use the <a href="chatbot-guide.html">chatbot guide</a> instead.</li>
+                    </ul>
+                    <div class="guide-callout warn"><strong>Read this first.</strong> A bot can work on your computer as you do, and new bots start with full access. Follow step 4 before you give one real work. Never paste pupils' names, IC numbers, marks or health details. The company that runs the AI model receives what you type.</div>
+                </div>
+            </section>
+
+            <section class="references-section">
+                <h2>Set it up</h2>
+                <div class="reference-category">
+                    <ol class="tool-workflow-steps">
+                        <li><div class="step-content"><strong>Install the app.</strong> Download it for <a href="https://github.com/milind-soni/OpenMausBot/releases/latest/download/OpenMausBot-setup.exe" target="_blank" rel="noopener">Windows</a>, <a href="https://github.com/milind-soni/OpenMausBot/releases/latest/download/OpenMausBot.dmg" target="_blank" rel="noopener">Mac (Apple silicon)</a>, <a href="https://github.com/milind-soni/OpenMausBot/releases/latest/download/OpenMausBot-intel.dmg" target="_blank" rel="noopener">Mac (Intel)</a> or <a href="https://github.com/milind-soni/OpenMausBot/releases/latest/download/OpenMausBot-amd64.deb" target="_blank" rel="noopener">Ubuntu 24.04</a>. Windows shows an "unknown publisher" warning because the installer is not signed yet. If you used this official link, choose "More info", then "Run anyway". On a school computer, ask your ICT coordinator first.</div></li>
+                        <li><div class="step-content"><strong>Get a free OpenRouter key.</strong> Sign in at <a href="https://openrouter.ai/keys" target="_blank" rel="noopener">openrouter.ai/keys</a>, create a key and copy it. You do not need to buy credit to use the free models. Treat the key like a password.</div></li>
+                        <li><div class="step-content"><strong>Connect the key.</strong> In OpenMausBot, open <strong>Settings</strong>, then <strong>AI</strong>, then <strong>More providers</strong>. Set up <strong>OpenRouter</strong> and paste the key. In a chat, open the model menu and choose a model marked <strong>(free)</strong>.</div></li>
+                        <li><div class="step-content"><strong>Make the bot ask before it acts.</strong> Click the bot's picture at the top of the chat, then the gear. Under <strong>Access</strong>, choose <strong>Ask for approval</strong>. Do this for every new bot.</div></li>
+                        <li><div class="step-content"><strong>Say hello.</strong> Type a small request, such as "Suggest three set induction ideas for Year 4 fractions". If it answers, you are ready.</div></li>
+                    </ol>
+                </div>
+            </section>
+
+            <section class="references-section">
+                <h2>Three bots to make first</h2>
+                <div class="reference-category">
+                    <p>Click <strong>+</strong> at the top of the sidebar, choose <strong>New bot</strong>, and paste one of these into its <strong>Instructions</strong>.</p>
+                    <h3>Lesson plan (RPH) drafter</h3>
+                    <pre class="guide-pre">Anda pembantu RPH untuk guru sekolah rendah di Malaysia.
+Tanya mata pelajaran, tahun, tajuk, tempoh dan Standard Pembelajaran jika belum diberi.
+Hasilkan RPH dalam jadual: objektif, kriteria kejayaan, set induksi, aktiviti, pentaksiran, refleksi.
+Jangan reka kod Standard Pembelajaran. Jika tidak pasti, tulis PERLU DISAHKAN.</pre>
+                    <h3>Meeting minutes writer</h3>
+                    <pre class="guide-pre">Anda setiausaha mesyuarat sekolah.
+Tukar nota yang saya tampal kepada minit mesyuarat rasmi dalam Bahasa Melayu.
+Akhiri dengan jadual tindakan: perkara, jawatan bertanggungjawab, tarikh akhir.
+Jangan tambah keputusan yang tiada dalam nota.</pre>
+                    <h3>Quiz maker</h3>
+                    <pre class="guide-pre">You write quizzes for Malaysian primary and secondary classes.
+Ask for subject, year or form, topic and number of questions if missing.
+Write original questions only, from easy to hard, with an answer key and one-line explanations.
+Do not copy past-year papers. Mark anything I should check against the DSKP.</pre>
+                    <p>Remove names from your meeting notes before you paste them. Use positions instead, such as "GPK HEM".</p>
+                </div>
+            </section>
+
+            <section class="references-section">
+                <h2>Free AI options compared</h2>
+                <div class="reference-category">
+                    <div class="guide-table-wrap" tabindex="0"><table class="guide-table">
+                        <thead><tr><th scope="col">Option</th><th scope="col">Free limit</th><th scope="col">Card needed to start</th><th scope="col">Good to know</th></tr></thead>
+                        <tbody>
+                            <tr><td>OpenRouter free models (used above)</td><td>20 requests a minute, 50 a day. 1,000 a day once you have bought 10 credits (US$10) in total. <a href="https://openrouter.ai/docs/api-reference/limits" target="_blank" rel="noopener">Source</a></td><td>No</td><td>Many models with one key. Some free models may train on what you type.</td></tr>
+                            <tr><td>OpenCode button in the app</td><td>Not stated in the app's guide. <a href="https://github.com/milind-soni/OpenMausBot/blob/main/apps/docs/content/docs/getting-started/installation.mdx" target="_blank" rel="noopener">Source</a></td><td>No, and no account</td><td>The quickest way to try. Bots connected this way can use files and the terminal, so step 4 matters more.</td></tr>
+                            <tr><td>Groq</td><td>For example gpt-oss-120b: 10 requests a minute, 100 a day, 200,000 tokens a day. <a href="https://console.groq.com/docs/rate-limits" target="_blank" rel="noopener">Source</a></td><td>Check when you sign up</td><td>Add it as an OpenAI-compatible service with base URL <code>https://api.groq.com/openai/v1</code>.</td></tr>
+                            <tr><td>Ollama on your own computer</td><td>No limit. <a href="https://github.com/milind-soni/OpenMausBot/blob/main/apps/docs/content/docs/providers/model-providers.mdx" target="_blank" rel="noopener">Source</a></td><td>No</td><td>Works offline, and what you type stays on the computer. Needs a strong laptop. See <a href="skills.html">offline tools</a>.</td></tr>
+                        </tbody>
+                    </table></div>
+                    <p>Limits checked on 29 December 2026. They change often. Each step a bot takes counts as one request, so one job can use several.</p>
+                </div>
+            </section>
+
+            <section class="references-section">
+                <h2>If something goes wrong</h2>
+                <div class="reference-category">
+                    <div class="guide-table-wrap" tabindex="0"><table class="guide-table">
+                        <thead><tr><th scope="col">What you see</th><th scope="col">What to do</th></tr></thead>
+                        <tbody>
+                            <tr><td>"This model needs OpenRouter credit"</td><td>You picked a paid model. Choose one marked (free).</td></tr>
+                            <tr><td>"OpenRouter's privacy settings block this free model"</td><td>Free models may need permission in your <a href="https://openrouter.ai/settings/privacy" target="_blank" rel="noopener">OpenRouter privacy settings</a>. Some of them may train on your messages, so only allow this if you never type private information.</td></tr>
+                            <tr><td>The bot stops after many requests</td><td>You have probably reached the daily limit. Wait until the next day or use another option above.</td></tr>
+                            <tr><td>The answer has wrong curriculum codes</td><td>AI models often invent them. Paste the correct standard from the DSKP yourself.</td></tr>
+                        </tbody>
+                    </table></div>
+                </div>
+            </section>
+
+            <section class="references-section">
+                <h2>Keep it safe</h2>
+                <div class="reference-category">
+                    <ul>
+                        <li>Your chats and keys are saved on your computer. Anyone who can open your files can open them, so do not use a shared staffroom account.</li>
+                        <li>Do not install it on a computer that holds pupil records.</li>
+                        <li>If a key leaks, delete it at OpenRouter and make a new one.</li>
+                        <li>To send less usage data to the app's maker, turn on <strong>Off the grid</strong> in <strong>Settings</strong>, <strong>Privacy</strong>.</li>
+                        <li>Read our <a href="safe-use.html">safe use page</a> before using AI with school work.</li>
+                    </ul>
+                    <p>These steps follow the <a href="https://github.com/milind-soni/OpenMausBot/blob/main/apps/docs/content/docs/index.mdx" target="_blank" rel="noopener">official OpenMausBot documentation</a>, read on 29 December 2026. We have not tested them on every computer, and menus may change. This library is not connected to OpenMausBot or to any AI company named here.</p>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Malaysian Teachers Prompt Library</p>
+            <nav aria-label="Footer">
+                <a href="index.html#contribute">Contribute a prompt</a>
+                <a href="https://github.com/lerlerchan/Prompt-libraries-for-Malaysia-Educators" target="_blank" rel="noopener">Source on GitHub</a>
+                <a href="mailto:lkchan@sc.edu.my">Contact</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

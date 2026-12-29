@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>教师 OpenMausBot 指南：使用免费 API 密钥</title>
+    <meta name="description" content="用免费的 OpenRouter API 密钥设置 OpenMausBot，处理教案、会议记录和小测验。为马来西亚教师编写的步骤。">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">跳到正文</a>
+
+    <header class="site-header">
+        <div class="container">
+            <a class="site-name" href="chinese.html">马来西亚教师提示词库</a>
+            <nav class="lang-nav" aria-label="语言">
+                <a href="openmausbot-guide.html" lang="en">English</a>
+                <a href="openmausbot-guide-malay.html" lang="ms">Bahasa Melayu</a>
+                <a href="openmausbot-guide-chinese.html" lang="zh-Hans" aria-current="true">中文</a>
+            </nav>
+            <nav class="site-nav" aria-label="主导航">
+                <a href="chinese.html">提示词</a>
+                <a href="chinese.html#ebook">免费电子书</a>
+                <a href="chatbot-guide-chinese.html">自建聊天机器人</a>
+                <a href="openmausbot-guide-chinese.html" aria-current="page">OpenMausBot</a>
+                <a href="safe-use-chinese.html">安全使用</a>
+                <a href="skills.html">离线工具</a>
+                <a href="references.html">参考资源</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-head">
+        <div class="container">
+            <h1>OpenMausBot：你自己的 AI 助手团队</h1>
+            <p>免费的开源应用，每个聊天都是一个有专门任务的 AI 机器人。本指南教你连接免费 AI 模型，不花钱就能开始。</p>
+        </div>
+    </div>
+
+    <main class="main-content" id="main">
+        <div class="container">
+            <section class="references-section">
+                <h2>适合你吗？</h2>
+                <div class="reference-category">
+                    <p>OpenMausBot（也叫 MausBot）在你自己的电脑上运行。你可以做一个写教案的机器人，再做一个写会议记录的机器人。每个机器人都会记住自己的指示，不必每次重新说明。</p>
+                    <ul>
+                        <li>需要 Windows 10（64 位）、Mac 或 Ubuntu 电脑，以及网络连接。</li>
+                        <li>需要大约 20 分钟和一个电子邮箱。</li>
+                        <li>如果你只是偶尔复制提示词，用<a href="chinese.html">提示词库</a>就够了。</li>
+                        <li>如果你想让学生或家长用手机打开聊天机器人，请看<a href="chatbot-guide-chinese.html">聊天机器人指南</a>。</li>
+                    </ul>
+                    <div class="guide-callout warn"><strong>请先阅读。</strong>机器人可以像你本人一样操作电脑，而且新机器人默认拥有完整权限。交给它正式工作之前，请先完成第 4 步。切勿贴上学生姓名、身份证号码、分数或健康资料。提供 AI 模型的公司会收到你输入的内容。</div>
+                </div>
+            </section>
+
+            <section class="references-section">
+                <h2>设置步骤</h2>
+                <div class="reference-category">
+                    <ol class="tool-workflow-steps">
+                        <li><div class="step-content"><strong>安装应用。</strong> 下载版本：<a href="https://github.com/milind-soni/OpenMausBot/releases/latest/download/OpenMausBot-setup.exe" target="_blank" rel="noopener">Windows</a>、<a href="https://github.com/milind-soni/OpenMausBot/releases/latest/download/OpenMausBot.dmg" target="_blank" rel="noopener">Mac (Apple silicon)</a>、<a href="https://github.com/milind-soni/OpenMausBot/releases/latest/download/OpenMausBot-intel.dmg" target="_blank" rel="noopener">Mac (Intel)</a> 或 <a href="https://github.com/milind-soni/OpenMausBot/releases/latest/download/OpenMausBot-amd64.deb" target="_blank" rel="noopener">Ubuntu 24.04</a>。安装程序尚未签名，所以 Windows 会显示“未知发布者”警告。如果你用的是这里的官方链接，请选“More info”，再选“Run anyway”。学校电脑请先询问 ICT 协调员。</div></li>
+                        <li><div class="step-content"><strong>取得免费的 OpenRouter 密钥。</strong> 在 <a href="https://openrouter.ai/keys" target="_blank" rel="noopener">openrouter.ai/keys</a> 登录，创建密钥并复制。使用免费模型不需要购买额度。请像密码一样保管密钥。</div></li>
+                        <li><div class="step-content"><strong>连接密钥。</strong> 在 OpenMausBot 打开 <strong>Settings</strong>、<strong>AI</strong>，再到 <strong>More providers</strong>。设置 <strong>OpenRouter</strong> 并贴上密钥。在聊天中打开模型菜单，选择标有 <strong>(free)</strong> 的模型。</div></li>
+                        <li><div class="step-content"><strong>让机器人先征求同意。</strong> 点击聊天顶部的机器人头像，再点齿轮。在 <strong>Access</strong> 选择 <strong>Ask for approval</strong>。每个新机器人都要这样设置。</div></li>
+                        <li><div class="step-content"><strong>试一试。</strong> 输入一个小要求，例如“为四年级分数课建议三个导入活动”。有回答就表示设置成功。</div></li>
+                    </ol>
+                </div>
+            </section>
+
+            <section class="references-section">
+                <h2>先做这三个机器人</h2>
+                <div class="reference-category">
+                    <p>点击侧栏顶部的 <strong>+</strong>，选 <strong>New bot</strong>，把以下其中一段贴到 <strong>Instructions</strong>。</p>
+                    <h3>教案助手</h3>
+                    <pre class="guide-pre">你是马来西亚华小教师的教案助手。
+如果我没有说明，请先问科目、年级、课题、时长和学习标准。
+用表格写教案：目标、成功准则、导入、活动、评估、反思。
+不要虚构学习标准编号。不确定时写“待确认”。</pre>
+                    <h3>会议记录员</h3>
+                    <pre class="guide-pre">你是学校会议秘书。
+把我贴上的笔记整理成正式会议记录，除非我另有要求，请用马来文书写。
+最后附上行动表：事项、负责职位、期限。
+不要加入笔记里没有的决定。</pre>
+                    <h3>小测验编写员</h3>
+                    <pre class="guide-pre">你为马来西亚中小学课堂编写小测验。
+如果我没有说明，请先问科目、年级、课题和题数。
+只写原创题目，由易到难，附答案和一句话解析。
+不要抄袭历届试题。需要我对照 DSKP 核实的地方请标明。</pre>
+                    <p>贴上会议笔记前，请先删除姓名，改用职位，例如“学生事务副校长”。</p>
+                </div>
+            </section>
+
+            <section class="references-section">
+                <h2>免费 AI 选项比较</h2>
+                <div class="reference-category">
+                    <div class="guide-table-wrap" tabindex="0"><table class="guide-table">
+                        <thead><tr><th scope="col">选项</th><th scope="col">免费限额</th><th scope="col">开始时需要信用卡吗</th><th scope="col">须知</th></tr></thead>
+                        <tbody>
+                            <tr><td>OpenRouter 免费模型（上面使用的）</td><td>每分钟 20 次，每天 50 次。累计购买 10 个额度（US$10）后，每天 1,000 次。<a href="https://openrouter.ai/docs/api-reference/limits" target="_blank" rel="noopener">来源</a></td><td>不需要</td><td>一个密钥可用多种模型。部分免费模型可能用你输入的内容训练 AI。</td></tr>
+                            <tr><td>应用内的 OpenCode 按钮</td><td>应用指南没有说明。<a href="https://github.com/milind-soni/OpenMausBot/blob/main/apps/docs/content/docs/getting-started/installation.mdx" target="_blank" rel="noopener">来源</a></td><td>不需要，也不用账号</td><td>最快的试用方法。这类机器人能使用文件和终端，所以第 4 步更重要。</td></tr>
+                            <tr><td>Groq</td><td>例如 gpt-oss-120b：每分钟 10 次，每天 100 次，每天 200,000 tokens。<a href="https://console.groq.com/docs/rate-limits" target="_blank" rel="noopener">来源</a></td><td>请在注册时查看</td><td>以兼容 OpenAI 的服务加入，base URL 为 <code>https://api.groq.com/openai/v1</code>。</td></tr>
+                            <tr><td>自己电脑上的 Ollama</td><td>没有限额。<a href="https://github.com/milind-soni/OpenMausBot/blob/main/apps/docs/content/docs/providers/model-providers.mdx" target="_blank" rel="noopener">来源</a></td><td>不需要</td><td>可离线使用，输入的内容留在电脑里。需要性能较好的笔记本电脑。见<a href="skills.html">离线工具</a>。</td></tr>
+                        </tbody>
+                    </table></div>
+                    <p>限额核对日期为 2026 年 12 月 29 日，经常会改变。机器人每走一步就算一次请求，所以一项工作可能用掉好几次。</p>
+                </div>
+            </section>
+
+            <section class="references-section">
+                <h2>遇到问题时</h2>
+                <div class="reference-category">
+                    <div class="guide-table-wrap" tabindex="0"><table class="guide-table">
+                        <thead><tr><th scope="col">看到的情况</th><th scope="col">处理方法</th></tr></thead>
+                        <tbody>
+                            <tr><td>“This model needs OpenRouter credit”</td><td>你选了付费模型，请改选标有 (free) 的模型。</td></tr>
+                            <tr><td>“OpenRouter's privacy settings block this free model”</td><td>免费模型可能需要你在 <a href="https://openrouter.ai/settings/privacy" target="_blank" rel="noopener">OpenRouter 隐私设置</a>中允许。部分模型可能用你的内容训练 AI，所以只有在绝不输入私人资料时才允许。</td></tr>
+                            <tr><td>多次请求后机器人停止回答</td><td>可能已达到每日限额。请隔天再用，或改用上面其他选项。</td></tr>
+                            <tr><td>答案中的课程编号有误</td><td>AI 经常虚构编号。请自己从 DSKP 贴上正确的标准。</td></tr>
+                        </tbody>
+                    </table></div>
+                </div>
+            </section>
+
+            <section class="references-section">
+                <h2>保障安全</h2>
+                <div class="reference-category">
+                    <ul>
+                        <li>聊天记录和密钥都存在你的电脑里。能打开你文件的人也能看到，所以不要使用教员室的共用账号。</li>
+                        <li>不要安装在存有学生记录的电脑上。</li>
+                        <li>密钥一旦外泄，请到 OpenRouter 删除，再创建新的。</li>
+                        <li>若想减少发送给开发者的使用数据，请在 <strong>Settings</strong> 的 <strong>Privacy</strong> 开启 <strong>Off the grid</strong>。</li>
+                        <li>用 AI 处理学校工作前，请先看<a href="safe-use-chinese.html">安全使用指南</a>。</li>
+                    </ul>
+                    <p>以上步骤依据 2026 年 12 月 29 日阅读的 <a href="https://github.com/milind-soni/OpenMausBot/blob/main/apps/docs/content/docs/index.mdx" target="_blank" rel="noopener">OpenMausBot 官方文档</a>。我们没有在每种电脑上测试，菜单也可能改变。本提示词库与 OpenMausBot 及文中提到的 AI 公司没有关联。</p>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 马来西亚教师提示词库</p>
+            <nav aria-label="Footer">
+                <a href="chinese.html#contribute">贡献提示词</a>
+                <a href="https://github.com/lerlerchan/Prompt-libraries-for-Malaysia-Educators" target="_blank" rel="noopener">GitHub 源代码</a>
+                <a href="mailto:lkchan@sc.edu.my">联系</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

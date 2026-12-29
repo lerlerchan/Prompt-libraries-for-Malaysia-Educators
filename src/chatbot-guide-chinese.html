@@ -1,74 +1,56 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-Hans">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>自建班级聊天机器人（免费）| Malaysian Teachers Prompt Library</title>
     <meta name="description" content="马来西亚教师分步指南：用 Dify 和免费的 NVIDIA Build API 密钥，做一个像 Prompt Library 助手那样的简单 AI 聊天机器人。无需编程。">
     <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <!-- Header -->
-    <header class="header">
+    <a class="skip-link" href="#main">跳到正文</a>
+
+    <header class="site-header">
         <div class="container">
-            <div class="header-content">
-                <div class="logo">
-                    <i class="fas fa-graduation-cap"></i>
-                    <h1>Malaysian Teachers Prompt Library</h1>
-                </div>
-                <nav class="nav">
-                    <a href="index.html">Home</a>
-                    <a href="index.html#categories">Prompts</a>
-                    <a href="index.html#about">About</a>
-                    <div class="nav-dropdown">
-                        <a href="references.html">References ▾</a>
-                        <div class="nav-dropdown-menu">
-                            <a href="references.html">📚 参考资源</a>
-                            <a href="skills.html">🛠️ 技能与工具</a>
-                            <a href="chatbot-guide-chinese.html">🤖 自建聊天机器人</a>
-                        </div>
-                    </div>
-                    <div class="language-selector">
-                        <span class="lang-label">Language:</span>
-                        <a href="chatbot-guide.html" class="lang-btn">English</a>
-                        <a href="chatbot-guide-malay.html" class="lang-btn">Bahasa</a>
-                        <a href="chatbot-guide-chinese.html" class="lang-btn active">中文</a>
-                    </div>
-                </nav>
-            </div>
+            <a class="site-name" href="chinese.html">马来西亚教师提示词库</a>
+            <nav class="lang-nav" aria-label="语言">
+                <a href="chatbot-guide.html" lang="en">English</a>
+                <a href="chatbot-guide-malay.html" lang="ms">Bahasa Melayu</a>
+                <a href="chatbot-guide-chinese.html" lang="zh-Hans" aria-current="true">中文</a>
+            </nav>
+            <nav class="site-nav" aria-label="主导航">
+                <a href="chinese.html">提示词</a>
+                <a href="chinese.html#ebook">免费电子书</a>
+                <a href="chatbot-guide-chinese.html" aria-current="page">自建聊天机器人</a>
+                <a href="openmausbot-guide-chinese.html">OpenMausBot</a>
+                <a href="safe-use-chinese.html">安全使用</a>
+                <a href="skills.html">离线工具</a>
+                <a href="references.html">参考资源</a>
+            </nav>
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="skills-hero">
+    <div class="page-head">
         <div class="container">
-            <h2>🤖 自建班级聊天机器人：免费，约 30 分钟</h2>
-            <p class="hero-subtitle">做一个像 Prompt Library 助手那样的聊天机器人，但回答的是<em>你自己</em>的资料：常见问题、评分标准、教学进度。使用 Dify 和免费的 NVIDIA Build API 密钥，无需编程。</p>
-            <div class="stats-chips">
-                <span class="stat-chip">无需编程</span>
-                <span class="stat-chip">免费密钥</span>
-                <span class="stat-chip">手机可用</span>
-            </div>
+            <h1>自建班级聊天机器人：免费，约 30 分钟</h1>
+            <p>做一个像 Prompt Library 助手那样的聊天机器人，但回答的是<em>你自己</em>的资料：常见问题、评分标准、教学进度。使用 Dify 和免费的 NVIDIA Build API 密钥，无需编程。</p>
         </div>
-    </section>
+    </div>
 
-    <!-- Breadcrumb -->
     <div class="container">
         <div class="breadcrumb">
-            <a href="index.html"><i class="fas fa-home"></i> 主页</a> /
+            <a href="index.html">主页</a> /
             <a href="references.html">参考资源</a> /
             <span>自建聊天机器人</span>
         </div>
     </div>
 
-    <!-- Main Content -->
-    <main class="main-content">
+    <main class="main-content" id="main">
         <div class="container">
 
             <!-- Before you start -->
             <section class="references-section">
-                <h2>✅ 开始之前</h2>
+                <h2>开始之前</h2>
                 <div class="reference-category">
                     <p><strong>Dify</strong> 是一个免费的无代码工具，可以把你的文件变成聊天机器人。<strong>NVIDIA Build</strong> 提供免费的 API 密钥，也就是机器人用来写答案的“大脑”。你需要准备：</p>
                     <ul>
@@ -77,7 +59,7 @@
                         <li>一台电脑用于设置（做好的机器人可以在手机上使用）。</li>
                     </ul>
                     <div class="guide-callout warn">
-                        <strong>⚠️ 绝对不要上传学生资料。</strong>不要放姓名、身份证号码、成绩、电话号码或照片。只用一般性的资料，并遵守学校的 AI 与个人资料保护（PDPA）规定。
+                        <strong>绝对不要上传学生资料。</strong>不要放姓名、身份证号码、成绩、电话号码或照片。只用一般性的资料，并遵守学校的 AI 与个人资料保护（PDPA）规定。
                     </div>
                 </div>
             </section>
@@ -95,7 +77,7 @@
                             点击 <em>Generate API Key</em>。密钥以 <code>nvapi-</code> 开头，只显示一次。请贴到私人笔记里。<strong>不要把密钥放进网页、聊天窗口或截图。</strong></div></li>
                     </ol>
                     <div class="guide-callout">
-                        <strong>💡 使用限额：</strong>免费方案有请求次数限制，而且可能会变动。在与全校分享机器人之前，请先到 <a href="https://build.nvidia.com" target="_blank" rel="noopener">build.nvidia.com</a> 查看最新限额。
+                        <strong>使用限额：</strong>免费方案有请求次数限制，而且可能会变动。在与全校分享机器人之前，请先到 <a href="https://build.nvidia.com" target="_blank" rel="noopener">build.nvidia.com</a> 查看最新限额。
                     </div>
                 </div>
             </section>
@@ -112,7 +94,7 @@
                         <li><div class="step-content"><strong>添加 NVIDIA 模型</strong>
                             点击头像，选择 <em>Settings</em>，再选 <em>Model Provider</em>。在 OpenAI-API-compatible 下选择 <em>Add Model</em>，按下表填写。不同版本的标签可能略有差异。</div></li>
                     </ol>
-                    <div class="guide-table-wrap">
+                    <div class="guide-table-wrap" tabindex="0">
                     <table class="guide-table">
                         <thead><tr><th>字段</th><th>填写内容</th></tr></thead>
                         <tbody>
@@ -161,7 +143,7 @@
                             把下面的模板复制到 <em>Instructions</em> 框里，并填写【括号】中的内容。</div></li>
                     </ol>
                     <p><strong>设置一览</strong></p>
-                    <div class="guide-table-wrap">
+                    <div class="guide-table-wrap" tabindex="0">
                     <table class="guide-table">
                         <thead><tr><th>设置</th><th>数值</th><th>原因</th></tr></thead>
                         <tbody>
@@ -181,7 +163,7 @@
 - 如果问题与【科目】无关，请礼貌地回复：“我只能回答【科目】的问题。”
 - 不要索取或储存个人资料（姓名、身份证号码、电话号码）。</pre>
                     <div class="guide-callout">
-                        <strong>💡 为什么要写“只能根据我的资料回答”？</strong>免费的小模型擅长引用你的资料，但被问到一般常识时可能会乱猜。这一条规则就能避免大部分错误答案。
+                        <strong>为什么要写“只能根据我的资料回答”？</strong>免费的小模型擅长引用你的资料，但被问到一般常识时可能会乱猜。这一条规则就能避免大部分错误答案。
                     </div>
                 </div>
             </section>
@@ -214,7 +196,7 @@
                             选择 <em>Embed Into Site</em>，把代码复制到你的 Google Site、Blogger 或学校网页中，放在页面结尾之前。Prompt Library 的助手就是这样运作的。</div></li>
                     </ol>
                     <div class="guide-callout warn">
-                        <strong>🔒 安全检查清单</strong>
+                        <strong>安全检查清单</strong>
                         <ul>
                             <li>你的 <code>nvapi-</code> 密钥只保存在 Dify 里，不会出现在嵌入代码中。</li>
                             <li>链接和气泡代码是公开的：任何拿到的人都可以聊天，并用掉你的免费额度。只分享给你的班级。</li>
@@ -227,9 +209,9 @@
 
             <!-- Troubleshooting -->
             <section class="references-section">
-                <h2>🛠️ 故障排除</h2>
+                <h2>故障排除</h2>
                 <div class="reference-category">
-                    <div class="guide-table-wrap">
+                    <div class="guide-table-wrap" tabindex="0">
                     <table class="guide-table">
                         <thead><tr><th>你看到的情况</th><th>可能原因与解决办法</th></tr></thead>
                         <tbody>
@@ -249,7 +231,7 @@
 
             <!-- Appendix -->
             <section class="references-section">
-                <h2>💻 备用方案：在自己的电脑上运行 Dify</h2>
+                <h2>备用方案：在自己的电脑上运行 Dify</h2>
                 <div class="reference-category">
                     <p>Dify 是开源软件。如果 Dify Cloud 不适合你，可以用 Docker 在自己的电脑上运行，完全免费且更私密。大约需要 30 分钟，并需要一些命令行基础，建议请学校的 ICT 老师协助。请按照 <a href="https://docs.dify.ai" target="_blank" rel="noopener">docs.dify.ai</a> 的官方指南操作。上面的第 1 至第 6 步保持不变。</p>
                 </div>
@@ -257,7 +239,7 @@
 
             <!-- Part 2 -->
             <section class="references-section">
-                <h2>🔜 即将推出：用 n8n 自动化学校行政工作</h2>
+                <h2>即将推出：用 n8n 自动化学校行政工作</h2>
                 <div class="reference-category">
                     <p>第 2 部分将介绍如何把同一个免费的 NVIDIA 密钥接到 n8n，用来自动起草家长信、整理表格内容并发送电子邮件。</p>
                     <p><a href="chinese.html" class="btn-primary">← 返回提示词库</a></p>
@@ -267,22 +249,14 @@
         </div>
     </main>
 
-    <!-- Footer -->
-    <footer class="footer">
+    <footer class="site-footer">
         <div class="container">
-            <div class="footer-content">
-                <div class="footer-left">
-                    <p>&copy; 2025 Malaysian Teachers Prompt Library</p>
-                    <p class="footer-note">为马来西亚教育工作者用心打造 ❤️</p>
-                </div>
-                <div class="footer-right">
-                    <a href="chinese.html">返回主页</a>
-                    <span class="separator">|</span>
-                    <a href="references.html">资源引用</a>
-                    <span class="separator">|</span>
-                    <a href="https://github.com/lerlerchan/Prompt-libraries-for-Malaysia-Educators" target="_blank">GitHub</a>
-                </div>
-            </div>
+            <p>&copy; 2026 马来西亚教师提示词库</p>
+            <nav aria-label="Footer">
+                <a href="chinese.html#contribute">贡献提示词</a>
+                <a href="https://github.com/lerlerchan/Prompt-libraries-for-Malaysia-Educators" target="_blank" rel="noopener">GitHub 源代码</a>
+                <a href="mailto:lkchan@sc.edu.my">联系</a>
+            </nav>
         </div>
     </footer>
 </body>

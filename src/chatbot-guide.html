@@ -6,69 +6,51 @@
     <title>Build Your Own Class Chatbot (Free) | Malaysian Teachers Prompt Library</title>
     <meta name="description" content="Step-by-step guide for Malaysian teachers: build a simple AI chatbot like the Prompt Library assistant using Dify and a free NVIDIA Build API key. No coding needed.">
     <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <!-- Header -->
-    <header class="header">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
         <div class="container">
-            <div class="header-content">
-                <div class="logo">
-                    <i class="fas fa-graduation-cap"></i>
-                    <h1>Malaysian Teachers Prompt Library</h1>
-                </div>
-                <nav class="nav">
-                    <a href="index.html">Home</a>
-                    <a href="index.html#categories">Prompts</a>
-                    <a href="index.html#about">About</a>
-                    <div class="nav-dropdown">
-                        <a href="references.html">References ▾</a>
-                        <div class="nav-dropdown-menu">
-                            <a href="references.html">📚 Resources</a>
-                            <a href="skills.html">🛠️ Skills &amp; Tools</a>
-                            <a href="chatbot-guide.html">🤖 Build Your Chatbot</a>
-                        </div>
-                    </div>
-                    <div class="language-selector">
-                        <span class="lang-label">Language:</span>
-                        <a href="chatbot-guide.html" class="lang-btn active">English</a>
-                        <a href="chatbot-guide-malay.html" class="lang-btn">Bahasa</a>
-                        <a href="chatbot-guide-chinese.html" class="lang-btn">中文</a>
-                    </div>
-                </nav>
-            </div>
+            <a class="site-name" href="index.html">Malaysian Teachers Prompt Library</a>
+            <nav class="lang-nav" aria-label="Language">
+                <a href="chatbot-guide.html" lang="en" aria-current="true">English</a>
+                <a href="chatbot-guide-malay.html" lang="ms">Bahasa Melayu</a>
+                <a href="chatbot-guide-chinese.html" lang="zh-Hans">中文</a>
+            </nav>
+            <nav class="site-nav" aria-label="Main">
+                <a href="index.html">Prompts</a>
+                <a href="index.html#ebook">Free eBook</a>
+                <a href="chatbot-guide.html" aria-current="page">Build a chatbot</a>
+                <a href="openmausbot-guide.html">OpenMausBot</a>
+                <a href="safe-use.html">Safe use</a>
+                <a href="skills.html">Offline tools</a>
+                <a href="references.html">Resources</a>
+            </nav>
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="skills-hero">
+    <div class="page-head">
         <div class="container">
-            <h2>🤖 Build Your Own Class Chatbot — Free, in About 30 Minutes</h2>
-            <p class="hero-subtitle">Make a chatbot like the Prompt Library assistant, but answering from <em>your</em> notes: FAQ, rubrics, scheme of work. Uses Dify and a free NVIDIA Build API key. No coding.</p>
-            <div class="stats-chips">
-                <span class="stat-chip">No coding</span>
-                <span class="stat-chip">Free key</span>
-                <span class="stat-chip">Works on phones</span>
-            </div>
+            <h1>Build Your Own Class Chatbot: Free, in About 30 Minutes</h1>
+            <p>Make a chatbot like the Prompt Library assistant, but answering from <em>your</em> notes: FAQ, rubrics, scheme of work. Uses Dify and a free NVIDIA Build API key. No coding.</p>
         </div>
-    </section>
+    </div>
 
-    <!-- Breadcrumb -->
     <div class="container">
         <div class="breadcrumb">
-            <a href="index.html"><i class="fas fa-home"></i> Home</a> /
+            <a href="index.html">Home</a> /
             <a href="references.html">References</a> /
             <span>Build Your Chatbot</span>
         </div>
     </div>
 
-    <!-- Main Content -->
-    <main class="main-content">
+    <main class="main-content" id="main">
         <div class="container">
 
             <!-- Before you start -->
             <section class="references-section">
-                <h2>✅ Before You Start</h2>
+                <h2>Before You Start</h2>
                 <div class="reference-category">
                     <p><strong>Dify</strong> is a free, no-code tool that turns your documents into a chatbot. <strong>NVIDIA Build</strong> gives you a free API key, which is the "brain" the chatbot uses to write answers. You need:</p>
                     <ul>
@@ -77,14 +59,14 @@
                         <li>A laptop or computer for setup (the finished chatbot works on phones).</li>
                     </ul>
                     <div class="guide-callout warn">
-                        <strong>⚠️ Never upload student data.</strong> No names, IC numbers, marks, phone numbers or photos. Use general notes only, and follow your school's AI and PDPA policy.
+                        <strong>Never upload student data.</strong> No names, IC numbers, marks, phone numbers or photos. Use general notes only, and follow your school's AI and PDPA policy.
                     </div>
                 </div>
             </section>
 
             <!-- Step 1 -->
             <section class="references-section">
-                <h2>Step 1 — Get a free NVIDIA Build key (5 min)</h2>
+                <h2>Step 1: Get a free NVIDIA Build key (5 min)</h2>
                 <div class="reference-category">
                     <ol class="tool-workflow-steps">
                         <li><div class="step-content"><strong>Open build.nvidia.com and sign in</strong>
@@ -95,14 +77,14 @@
                             Click <em>Generate API Key</em>. It starts with <code>nvapi-</code> and is shown only once. Paste it into a private note. <strong>Never put this key in a web page, a chat or a screenshot.</strong></div></li>
                     </ol>
                     <div class="guide-callout">
-                        <strong>💡 Limits:</strong> the free tier has a request limit and may change. Check the current limits on <a href="https://build.nvidia.com" target="_blank" rel="noopener">build.nvidia.com</a> before you share your chatbot with a whole school.
+                        <strong>Limits:</strong> the free tier has a request limit and may change. Check the current limits on <a href="https://build.nvidia.com" target="_blank" rel="noopener">build.nvidia.com</a> before you share your chatbot with a whole school.
                     </div>
                 </div>
             </section>
 
             <!-- Step 2 -->
             <section class="references-section">
-                <h2>Step 2 — Create your Dify account and connect NVIDIA (10 min)</h2>
+                <h2>Step 2: Create your Dify account and connect NVIDIA (10 min)</h2>
                 <div class="reference-category">
                     <ol class="tool-workflow-steps">
                         <li><div class="step-content"><strong>Sign up for Dify Cloud</strong>
@@ -112,7 +94,7 @@
                         <li><div class="step-content"><strong>Add the NVIDIA model</strong>
                             Click your profile picture, then <em>Settings</em>, then <em>Model Provider</em>. Under OpenAI-API-compatible choose <em>Add Model</em> and fill in the table below. Labels may look slightly different in your version.</div></li>
                     </ol>
-                    <div class="guide-table-wrap">
+                    <div class="guide-table-wrap" tabindex="0">
                     <table class="guide-table">
                         <thead><tr><th>Field</th><th>Value</th></tr></thead>
                         <tbody>
@@ -133,7 +115,7 @@
 
             <!-- Step 3 -->
             <section class="references-section">
-                <h2>Step 3 — Give the chatbot your notes (5 min)</h2>
+                <h2>Step 3: Give the chatbot your notes (5 min)</h2>
                 <div class="reference-category">
                     <ol class="tool-workflow-steps">
                         <li><div class="step-content"><strong>Create a Knowledge base</strong>
@@ -148,7 +130,7 @@
 
             <!-- Step 4 -->
             <section class="references-section">
-                <h2>Step 4 — Create the chatbot (5 min)</h2>
+                <h2>Step 4: Create the chatbot (5 min)</h2>
                 <div class="reference-category">
                     <ol class="tool-workflow-steps">
                         <li><div class="step-content"><strong>Create the app</strong>
@@ -161,7 +143,7 @@
                             Copy the template below into the <em>Instructions</em> box and fill in the [brackets].</div></li>
                     </ol>
                     <p><strong>Settings at a glance</strong></p>
-                    <div class="guide-table-wrap">
+                    <div class="guide-table-wrap" tabindex="0">
                     <table class="guide-table">
                         <thead><tr><th>Setting</th><th>Value</th><th>Why</th></tr></thead>
                         <tbody>
@@ -181,14 +163,14 @@ If the answer is not in the context, say: "I can't find this in my notes. Please
 - If asked about something unrelated to [SUBJECT], reply politely: "I can only help with [SUBJECT] questions."
 - Never ask for or store personal data (name, IC number, phone number).</pre>
                     <div class="guide-callout">
-                        <strong>💡 Why "ANSWER ONLY from my notes"?</strong> Small free models are good at quoting your notes but can guess when asked general facts. This one rule prevents most wrong answers.
+                        <strong>Why "ANSWER ONLY from my notes"?</strong> Small free models are good at quoting your notes but can guess when asked general facts. This one rule prevents most wrong answers.
                     </div>
                 </div>
             </section>
 
             <!-- Step 5 -->
             <section class="references-section">
-                <h2>Step 5 — Test it with 5 questions (5 min)</h2>
+                <h2>Step 5: Test it with 5 questions (5 min)</h2>
                 <div class="reference-category">
                     <p>Use the preview panel on the right and ask:</p>
                     <ol>
@@ -203,7 +185,7 @@ If the answer is not in the context, say: "I can't find this in my notes. Please
 
             <!-- Step 6 -->
             <section class="references-section">
-                <h2>Step 6 — Share it</h2>
+                <h2>Step 6: Share it</h2>
                 <div class="reference-category">
                     <ol class="tool-workflow-steps">
                         <li><div class="step-content"><strong>Publish</strong>
@@ -214,7 +196,7 @@ If the answer is not in the context, say: "I can't find this in my notes. Please
                             Choose <em>Embed Into Site</em> and copy the code into your Google Site, Blogger or school page, just before the end of the page. This is how the Prompt Library assistant works.</div></li>
                     </ol>
                     <div class="guide-callout warn">
-                        <strong>🔒 Safety checklist</strong>
+                        <strong>Safety checklist</strong>
                         <ul>
                             <li>Your <code>nvapi-</code> key stays inside Dify. It is never part of the embed code.</li>
                             <li>The link and bubble code are public: anyone who has them can chat and use up your free quota. Share it with your class only.</li>
@@ -227,9 +209,9 @@ If the answer is not in the context, say: "I can't find this in my notes. Please
 
             <!-- Troubleshooting -->
             <section class="references-section">
-                <h2>🛠️ Troubleshooting</h2>
+                <h2>Troubleshooting</h2>
                 <div class="reference-category">
-                    <div class="guide-table-wrap">
+                    <div class="guide-table-wrap" tabindex="0">
                     <table class="guide-table">
                         <thead><tr><th>What you see</th><th>Likely cause and fix</th></tr></thead>
                         <tbody>
@@ -249,7 +231,7 @@ If the answer is not in the context, say: "I can't find this in my notes. Please
 
             <!-- Appendix -->
             <section class="references-section">
-                <h2>💻 Backup: run Dify on your own computer</h2>
+                <h2>Backup: run Dify on your own computer</h2>
                 <div class="reference-category">
                     <p>Dify is open source. If Dify Cloud does not fit your needs, you can run it with Docker on your own computer, fully free and private. It takes about 30 minutes and some comfort with the command line, so ask your school IT teacher to help. Follow the official guide at <a href="https://docs.dify.ai" target="_blank" rel="noopener">docs.dify.ai</a>. Steps 1 to 6 above stay the same.</p>
                 </div>
@@ -257,7 +239,7 @@ If the answer is not in the context, say: "I can't find this in my notes. Please
 
             <!-- Part 2 -->
             <section class="references-section">
-                <h2>🔜 Coming next: automate school admin with n8n</h2>
+                <h2>Coming next: automate school admin with n8n</h2>
                 <div class="reference-category">
                     <p>Part 2 will show how to connect the same free NVIDIA key to n8n to draft parent letters, summarise forms and send emails automatically.</p>
                     <p><a href="index.html" class="btn-primary">← Back to the Prompt Library</a></p>
@@ -267,26 +249,14 @@ If the answer is not in the context, say: "I can't find this in my notes. Please
         </div>
     </main>
 
-    <!-- Footer -->
-    <footer class="footer">
+    <footer class="site-footer">
         <div class="container">
-            <div class="footer-content">
-                <div class="footer-left">
-                    <p>&copy; 2025 Malaysian Teachers Prompt Library</p>
-                    <p class="footer-note">Built with ❤️ for Malaysian educators</p>
-                </div>
-                <div class="footer-right">
-                    <a href="https://github.com/lerlerchan/Prompt-libraries-for-Malaysia-Educators" target="_blank">
-                        <i class="fab fa-github"></i> Open Source on GitHub
-                    </a>
-                    <span class="separator">|</span>
-                    <a href="index.html#contribute">Contribute</a>
-                    <span class="separator">|</span>
-                    <a href="references.html">References</a>
-                    <span class="separator">|</span>
-                    <a href="mailto:lkchan@sc.edu.my">Contact</a>
-                </div>
-            </div>
+            <p>&copy; 2026 Malaysian Teachers Prompt Library</p>
+            <nav aria-label="Footer">
+                <a href="index.html#contribute">Contribute a prompt</a>
+                <a href="https://github.com/lerlerchan/Prompt-libraries-for-Malaysia-Educators" target="_blank" rel="noopener">Source on GitHub</a>
+                <a href="mailto:lkchan@sc.edu.my">Contact</a>
+            </nav>
         </div>
     </footer>
 </body>

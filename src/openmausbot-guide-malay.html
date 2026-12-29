@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panduan OpenMausBot untuk Guru, dengan Kunci API Percuma</title>
+    <meta name="description" content="Sediakan OpenMausBot untuk kerja sekolah dengan kunci API OpenRouter percuma: RPH, minit mesyuarat dan kuiz. Langkah untuk guru Malaysia.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Terus ke kandungan</a>
+
+    <header class="site-header">
+        <div class="container">
+            <a class="site-name" href="malay.html">Perpustakaan Prompt Guru Malaysia</a>
+            <nav class="lang-nav" aria-label="Bahasa">
+                <a href="openmausbot-guide.html" lang="en">English</a>
+                <a href="openmausbot-guide-malay.html" lang="ms" aria-current="true">Bahasa Melayu</a>
+                <a href="openmausbot-guide-chinese.html" lang="zh-Hans">中文</a>
+            </nav>
+            <nav class="site-nav" aria-label="Utama">
+                <a href="malay.html">Prompt</a>
+                <a href="malay.html#ebook">eBuku percuma</a>
+                <a href="chatbot-guide-malay.html">Bina chatbot</a>
+                <a href="openmausbot-guide-malay.html" aria-current="page">OpenMausBot</a>
+                <a href="safe-use-malay.html">Guna dengan selamat</a>
+                <a href="skills.html">Alat luar talian</a>
+                <a href="references.html">Rujukan</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-head">
+        <div class="container">
+            <h1>OpenMausBot: pasukan pembantu AI anda sendiri</h1>
+            <p>Aplikasi percuma sumber terbuka. Setiap sembang ialah bot AI dengan tugas tersendiri. Panduan ini menyambungkannya kepada model AI percuma, jadi anda boleh bermula tanpa bayaran.</p>
+        </div>
+    </div>
+
+    <main class="main-content" id="main">
+        <div class="container">
+            <section class="references-section">
+                <h2>Sesuai untuk anda?</h2>
+                <div class="reference-category">
+                    <p>OpenMausBot (juga dipanggil MausBot) berjalan pada komputer anda sendiri. Buat satu bot untuk RPH, satu lagi untuk minit mesyuarat, dan seterusnya. Setiap bot menyimpan arahannya sendiri, jadi anda tidak perlu menerangkan tugas berulang kali.</p>
+                    <ul>
+                        <li>Anda perlukan komputer Windows 10 (64-bit), Mac atau Ubuntu serta sambungan internet.</li>
+                        <li>Anda perlukan kira-kira 20 minit dan alamat e-mel.</li>
+                        <li>Jika anda hanya mahu menyalin prompt sekali-sekala, <a href="malay.html">perpustakaan prompt</a> sudah memadai.</li>
+                        <li>Jika anda mahu chatbot yang boleh dibuka oleh murid atau ibu bapa di telefon, guna <a href="chatbot-guide-malay.html">panduan chatbot</a>.</li>
+                    </ul>
+                    <div class="guide-callout warn"><strong>Baca dahulu.</strong> Bot boleh bekerja pada komputer seperti anda sendiri, dan bot baharu bermula dengan akses penuh. Ikut langkah 4 sebelum memberinya kerja sebenar. Jangan sekali-kali tampal nama murid, nombor kad pengenalan, markah atau maklumat kesihatan. Syarikat yang menjalankan model AI menerima apa yang anda taip.</div>
+                </div>
+            </section>
+
+            <section class="references-section">
+                <h2>Langkah persediaan</h2>
+                <div class="reference-category">
+                    <ol class="tool-workflow-steps">
+                        <li><div class="step-content"><strong>Pasang aplikasi.</strong> Muat turun untuk <a href="https://github.com/milind-soni/OpenMausBot/releases/latest/download/OpenMausBot-setup.exe" target="_blank" rel="noopener">Windows</a>, <a href="https://github.com/milind-soni/OpenMausBot/releases/latest/download/OpenMausBot.dmg" target="_blank" rel="noopener">Mac (Apple silicon)</a>, <a href="https://github.com/milind-soni/OpenMausBot/releases/latest/download/OpenMausBot-intel.dmg" target="_blank" rel="noopener">Mac (Intel)</a> atau <a href="https://github.com/milind-soni/OpenMausBot/releases/latest/download/OpenMausBot-amd64.deb" target="_blank" rel="noopener">Ubuntu 24.04</a>. Windows memaparkan amaran "unknown publisher" kerana pemasang belum ditandatangani. Jika anda menggunakan pautan rasmi ini, pilih "More info", kemudian "Run anyway". Bagi komputer sekolah, tanya penyelaras ICT dahulu.</div></li>
+                        <li><div class="step-content"><strong>Dapatkan kunci OpenRouter percuma.</strong> Log masuk di <a href="https://openrouter.ai/keys" target="_blank" rel="noopener">openrouter.ai/keys</a>, cipta kunci dan salin. Anda tidak perlu membeli kredit untuk model percuma. Jaga kunci ini seperti kata laluan.</div></li>
+                        <li><div class="step-content"><strong>Sambungkan kunci.</strong> Dalam OpenMausBot, buka <strong>Settings</strong>, <strong>AI</strong>, kemudian <strong>More providers</strong>. Sediakan <strong>OpenRouter</strong> dan tampal kunci. Dalam sembang, buka menu model dan pilih model bertanda <strong>(free)</strong>.</div></li>
+                        <li><div class="step-content"><strong>Pastikan bot meminta izin.</strong> Klik gambar bot di bahagian atas sembang, kemudian ikon gear. Di bawah <strong>Access</strong>, pilih <strong>Ask for approval</strong>. Buat begini untuk setiap bot baharu.</div></li>
+                        <li><div class="step-content"><strong>Cuba dahulu.</strong> Taip permintaan kecil, contohnya "Cadangkan tiga set induksi untuk pecahan Tahun 4". Jika bot menjawab, anda sudah bersedia.</div></li>
+                    </ol>
+                </div>
+            </section>
+
+            <section class="references-section">
+                <h2>Tiga bot untuk bermula</h2>
+                <div class="reference-category">
+                    <p>Klik <strong>+</strong> di atas bar sisi, pilih <strong>New bot</strong>, dan tampal salah satu teks ini dalam <strong>Instructions</strong>.</p>
+                    <h3>Pembantu RPH</h3>
+                    <pre class="guide-pre">Anda pembantu RPH untuk guru sekolah rendah di Malaysia.
+Tanya mata pelajaran, tahun, tajuk, tempoh dan Standard Pembelajaran jika belum diberi.
+Hasilkan RPH dalam jadual: objektif, kriteria kejayaan, set induksi, aktiviti, pentaksiran, refleksi.
+Jangan reka kod Standard Pembelajaran. Jika tidak pasti, tulis PERLU DISAHKAN.</pre>
+                    <h3>Penulis minit mesyuarat</h3>
+                    <pre class="guide-pre">Anda setiausaha mesyuarat sekolah.
+Tukar nota yang saya tampal kepada minit mesyuarat rasmi dalam Bahasa Melayu.
+Akhiri dengan jadual tindakan: perkara, jawatan bertanggungjawab, tarikh akhir.
+Jangan tambah keputusan yang tiada dalam nota.</pre>
+                    <h3>Pembina kuiz</h3>
+                    <pre class="guide-pre">Anda pembina kuiz untuk kelas sekolah rendah dan menengah di Malaysia.
+Tanya mata pelajaran, tahun atau tingkatan, tajuk dan bilangan soalan jika belum diberi.
+Tulis soalan asli sahaja, daripada mudah kepada sukar, dengan jawapan dan penjelasan satu ayat.
+Jangan salin kertas tahun lepas. Tandakan perkara yang perlu saya semak dengan DSKP.</pre>
+                    <p>Buang nama daripada nota mesyuarat sebelum menampalnya. Guna jawatan, contohnya "GPK HEM".</p>
+                </div>
+            </section>
+
+            <section class="references-section">
+                <h2>Perbandingan pilihan AI percuma</h2>
+                <div class="reference-category">
+                    <div class="guide-table-wrap" tabindex="0"><table class="guide-table">
+                        <thead><tr><th scope="col">Pilihan</th><th scope="col">Had percuma</th><th scope="col">Perlu kad untuk mula</th><th scope="col">Perkara penting</th></tr></thead>
+                        <tbody>
+                            <tr><td>Model percuma OpenRouter (digunakan di atas)</td><td>20 permintaan seminit, 50 sehari. 1,000 sehari selepas membeli 10 kredit (US$10) secara keseluruhan. <a href="https://openrouter.ai/docs/api-reference/limits" target="_blank" rel="noopener">Sumber</a></td><td>Tidak</td><td>Banyak model dengan satu kunci. Sesetengah model percuma mungkin melatih AI dengan teks anda.</td></tr>
+                            <tr><td>Butang OpenCode dalam aplikasi</td><td>Tidak dinyatakan dalam panduan aplikasi. <a href="https://github.com/milind-soni/OpenMausBot/blob/main/apps/docs/content/docs/getting-started/installation.mdx" target="_blank" rel="noopener">Sumber</a></td><td>Tidak, dan tanpa akaun</td><td>Cara paling cepat untuk mencuba. Bot ini boleh menggunakan fail dan terminal, jadi langkah 4 lebih penting.</td></tr>
+                            <tr><td>Groq</td><td>Contoh gpt-oss-120b: 10 permintaan seminit, 100 sehari, 200,000 token sehari. <a href="https://console.groq.com/docs/rate-limits" target="_blank" rel="noopener">Sumber</a></td><td>Semak semasa mendaftar</td><td>Tambah sebagai perkhidmatan serasi OpenAI dengan base URL <code>https://api.groq.com/openai/v1</code>.</td></tr>
+                            <tr><td>Ollama pada komputer sendiri</td><td>Tiada had. <a href="https://github.com/milind-soni/OpenMausBot/blob/main/apps/docs/content/docs/providers/model-providers.mdx" target="_blank" rel="noopener">Sumber</a></td><td>Tidak</td><td>Berfungsi luar talian dan teks anda kekal pada komputer. Perlukan komputer riba yang berkuasa. Lihat <a href="skills.html">alat luar talian</a>.</td></tr>
+                        </tbody>
+                    </table></div>
+                    <p>Had disemak pada 29 Disember 2026 dan kerap berubah. Setiap langkah bot dikira sebagai satu permintaan, jadi satu tugas boleh menggunakan beberapa permintaan.</p>
+                </div>
+            </section>
+
+            <section class="references-section">
+                <h2>Jika ada masalah</h2>
+                <div class="reference-category">
+                    <div class="guide-table-wrap" tabindex="0"><table class="guide-table">
+                        <thead><tr><th scope="col">Apa yang dipaparkan</th><th scope="col">Apa yang perlu dibuat</th></tr></thead>
+                        <tbody>
+                            <tr><td>"This model needs OpenRouter credit"</td><td>Anda memilih model berbayar. Pilih yang bertanda (free).</td></tr>
+                            <tr><td>"OpenRouter's privacy settings block this free model"</td><td>Model percuma mungkin memerlukan kebenaran dalam <a href="https://openrouter.ai/settings/privacy" target="_blank" rel="noopener">tetapan privasi OpenRouter</a>. Sesetengahnya mungkin melatih AI dengan mesej anda, jadi benarkan hanya jika anda tidak menaip maklumat peribadi.</td></tr>
+                            <tr><td>Bot berhenti selepas banyak permintaan</td><td>Mungkin had harian sudah dicapai. Tunggu esok atau guna pilihan lain di atas.</td></tr>
+                            <tr><td>Kod kurikulum dalam jawapan salah</td><td>Model AI kerap mereka kod. Tampal sendiri standard yang betul daripada DSKP.</td></tr>
+                        </tbody>
+                    </table></div>
+                </div>
+            </section>
+
+            <section class="references-section">
+                <h2>Jaga keselamatan</h2>
+                <div class="reference-category">
+                    <ul>
+                        <li>Sembang dan kunci disimpan pada komputer anda. Sesiapa yang boleh membuka fail anda boleh membacanya, jadi jangan guna akaun kongsi bilik guru.</li>
+                        <li>Jangan pasang pada komputer yang menyimpan rekod murid.</li>
+                        <li>Jika kunci terdedah, padamkannya di OpenRouter dan buat yang baharu.</li>
+                        <li>Untuk mengurangkan data penggunaan yang dihantar kepada pembuat aplikasi, hidupkan <strong>Off the grid</strong> dalam <strong>Settings</strong>, <strong>Privacy</strong>.</li>
+                        <li>Baca <a href="safe-use-malay.html">panduan guna dengan selamat</a> sebelum menggunakan AI untuk kerja sekolah.</li>
+                    </ul>
+                    <p>Langkah ini mengikut <a href="https://github.com/milind-soni/OpenMausBot/blob/main/apps/docs/content/docs/index.mdx" target="_blank" rel="noopener">dokumentasi rasmi OpenMausBot</a>, dibaca pada 29 Disember 2026. Kami belum mengujinya pada semua komputer dan menu mungkin berubah. Perpustakaan ini tiada kaitan dengan OpenMausBot atau syarikat AI yang disebut.</p>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Perpustakaan Prompt Guru Malaysia</p>
+            <nav aria-label="Footer">
+                <a href="malay.html#contribute">Sumbang prompt</a>
+                <a href="https://github.com/lerlerchan/Prompt-libraries-for-Malaysia-Educators" target="_blank" rel="noopener">Kod sumber di GitHub</a>
+                <a href="mailto:lkchan@sc.edu.my">Hubungi</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
