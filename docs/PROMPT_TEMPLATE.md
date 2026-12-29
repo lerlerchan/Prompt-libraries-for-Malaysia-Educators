@@ -63,20 +63,22 @@ Guidelines for writing:
 
 ---
 
-## Code Format for prompts-data.js
+## Code Format for the prompt data files
 
 Once approved, your prompt will be added in this format:
 
 ```javascript
 {
-    title: "Your Prompt Title Here",
-    description: "Brief description of what this prompt does (1-2 sentences)",
+    id: "en-stem-4",            // unique, never change it later: links depend on it
+    task: "plan",               // plan, questions, marking, parents, support, class, admin or visuals
+    level: "primary",           // primary, secondary, or "" for any level
+    exam: [],                   // any of "uasa", "mpt4", "spm", "igcse", "uec"
+    title: "Your Prompt Title",
+    description: "One line on what the prompt does",
     tags: ["Tag1", "Tag2", "Tag3"],
     prompt: `Your full prompt text here.
 
-Can span multiple lines.
-Use clear formatting.
-Include [Bracketed] customization fields.`
+Use [Brackets] for the parts a teacher fills in.`
 }
 ```
 

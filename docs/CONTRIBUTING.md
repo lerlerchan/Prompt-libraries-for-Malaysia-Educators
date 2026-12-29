@@ -32,7 +32,7 @@ Tell us what's working and what's not.
    - Click the "Fork" button at the top of this page
 
 2. **Edit the Prompts File**
-   - Navigate to `prompts-data.js`
+   - Navigate to `src/prompts-data.js`, `src/prompts-data-bm.js` or `src/prompts-data-zh.js`
    - Click the pencil icon (Edit this file)
 
 3. **Add Your Prompt**
@@ -72,13 +72,13 @@ cd malaysia-teacher-prompts
 git checkout -b add-new-prompt-name
 ```
 
-3. **Edit `prompts-data.js`**
+3. **Edit the data file for your language**: `src/prompts-data.js` (English), `src/prompts-data-bm.js` (Bahasa Melayu) or `src/prompts-data-zh.js` (Chinese)
    - Add your prompt in the appropriate category
    - Test locally by opening `index.html` in browser
 
 4. **Commit and Push**
 ```bash
-git add prompts-data.js
+git add src/prompts-data*.js
 git commit -m "Add: [Prompt Name] for [Subject/Category]"
 git push origin add-new-prompt-name
 ```
@@ -205,10 +205,7 @@ Want to add an entirely new category? Great!
 
 ### Where to Add Translations:
 
-Create separate files:
-- `index-bm.html` for Bahasa Melayu
-- `index-zh.html` for Chinese
-- `prompts-data-bm.js` and `prompts-data-zh.js`
+Add the translated prompt to `src/prompts-data-bm.js` or `src/prompts-data-zh.js`, with its own `id`
 
 ## 🐛 Reporting Bugs
 

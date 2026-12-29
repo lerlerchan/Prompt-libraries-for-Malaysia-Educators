@@ -10,7 +10,7 @@ You now have all the files needed for a complete, professional prompt library we
 - `index.html` - Main webpage
 - `styles.css` - Beautiful styling
 - `script.js` - Interactive features
-- `prompts-data.js` - 150+ prompts database
+- `src/prompts-data.js`, `-bm.js`, `-zh.js` - the prompts, one file per language
 
 📚 **Documentation:**
 - `README.md` - Project overview
@@ -198,7 +198,7 @@ With:
 
 ### Quick Method:
 
-1. Open `prompts-data.js`
+1. Open the data file for your language, such as `src/prompts-data.js`
 2. Find the category you want
 3. Copy this template:
 

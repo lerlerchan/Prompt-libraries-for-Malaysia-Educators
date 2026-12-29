@@ -137,38 +137,37 @@ body {
 
 ### Modify Hero Section
 
-Edit the gradient in `styles.css`:
-
-```css
-.hero {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    /* Change these color codes */
-}
-```
+The green search panel is `.cover` in `styles.css`. Colours are set once at the top of the file, under `:root`.
 
 ## 📝 Adding More Prompts
 
-### Edit prompts-data.js
+### Edit the data files
 
-1. Open `prompts-data.js`
+There is one file per language in `src/`: `prompts-data.js` (English), `prompts-data-bm.js` (Bahasa Melayu) and `prompts-data-zh.js` (Chinese). The format is the same in all three.
+
+1. Open the data file for your language, such as `src/prompts-data.js`
 2. Find the category where you want to add a prompt
 3. Add your prompt following this structure:
 
 ```javascript
 {
+    id: "en-stem-4",            // unique, never change it later: links depend on it
+    task: "plan",               // plan, questions, marking, parents, support, class, admin or visuals
+    level: "primary",           // primary, secondary, or "" for any level
+    exam: [],                   // any of "uasa", "mpt4", "spm", "igcse", "uec"
     title: "Your Prompt Title",
-    description: "Brief description",
+    description: "One line on what the prompt does",
     tags: ["Tag1", "Tag2", "Tag3"],
     prompt: `Your full prompt text here.
 
-Include instructions.
-Use [Brackets] for custom fields.`
+Use [Brackets] for the parts a teacher fills in.`
 }
 ```
 
 4. Save the file
-5. Commit and push to GitHub
-6. Site updates automatically in 1-2 minutes!
+5. Run `node scripts/build-dify-kb.mjs` to refresh the assistant files (see `docs/dify/SETUP.md`)
+6. Commit and push to GitHub
+7. Site updates automatically in 1-2 minutes!
 
 ### Adding a New Category
 
@@ -178,7 +177,6 @@ In `prompts-data.js`, add a new category object:
 {
     id: "new-category-id",
     name: "New Category Name",
-    icon: "fa-icon-name",  // Find icons at fontawesome.com
     description: "Description of this category",
     prompts: [
         // Add prompts here
@@ -188,41 +186,7 @@ In `prompts-data.js`, add a new category object:
 
 ## 🌐 Adding Multiple Languages
 
-### Create Language Versions
-
-1. **Duplicate files:**
-   - Copy `index.html` → `index-bm.html` (Bahasa Melayu)
-   - Copy `index.html` → `index-zh.html` (Chinese)
-   - Copy `prompts-data.js` → `prompts-data-bm.js`
-   - Copy `prompts-data.js` → `prompts-data-zh.js`
-
-2. **Translate content in new files**
-
-3. **Add language switcher in header:**
-
-```html
-<div class="language-switcher">
-    <a href="index.html">English</a>
-    <a href="index-bm.html">Bahasa Melayu</a>
-    <a href="index-zh.html">中文</a>
-</div>
-```
-
-4. **Add CSS for language switcher:**
-
-```css
-.language-switcher {
-    display: flex;
-    gap: 1rem;
-}
-
-.language-switcher a {
-    padding: 0.5rem 1rem;
-    background: var(--bg-color);
-    border-radius: 0.5rem;
-    text-decoration: none;
-}
-```
+The site has English (`index.html`), Bahasa Melayu (`malay.html`) and Chinese (`chinese.html`) pages. All three use the same `script.js`. Interface words are in the `UI` object at the top of that file, and search synonyms are in `synonyms.js`.
 
 ## 🔧 Troubleshooting
 

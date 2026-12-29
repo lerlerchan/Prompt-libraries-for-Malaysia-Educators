@@ -122,7 +122,7 @@ See our [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
 
 **Quick Method:**
 1. Fork this repository
-2. Edit `prompts-data.js` to add your prompt
+2. Add your prompt to `src/prompts-data.js` (English), `src/prompts-data-bm.js` (BM) or `src/prompts-data-zh.js` (Chinese)
 3. Submit a Pull Request
 4. We'll review and merge!
 
@@ -179,25 +179,25 @@ Any other AI chat tool compatible with the respective language!
 
 - **Frontend**: HTML5, CSS3, Vanilla JavaScript
 - **Hosting**: GitHub Pages
-- **Icons**: Font Awesome
 - **No Framework Required** - Pure, lightweight code
 
 ## 📄 File Structure
 
 ```
-malaysia-teacher-prompts/
-│
-├── index.html              # Main landing page with language selection
-├── styles.css              # Styling
-├── script.js               # Interactivity
-├── prompts-data.js         # All prompts data
-├── README.md               # This file
-├── CONTRIBUTING.md         # Contribution guidelines
-├── PROMPT_TEMPLATE.md      # English prompts documentation
-├── CHINESE_PROMPTS.md      # Chinese prompts (中文提示词) for SJKC/UEC
-├── MALAY_PROMPTS.md        # Malay prompts (coming soon)
-│
-└── assets/                 # Images/icons (optional)
+index.html                  Redirects to src/index.html
+src/
+  index.html                Finder, all languages
+  malay.html, chinese.html  Same finder, preset to one language
+  script.js, synonyms.js    Finder code and search synonyms
+  prompts-data*.js          Prompts: English, -bm, -zh
+  styles.css                All styling
+  chatbot-guide*.html       Build a chatbot with Dify
+  openmausbot-guide*.html   OpenMausBot with a free API key
+  safe-use*.html            Using AI safely at school
+  skills.html               Offline tools
+  references.html           Resources
+scripts/build-dify-kb.mjs   Builds the assistant's knowledge files
+docs/dify/                  Knowledge files and Dify setup steps
 ```
 
 ## 🐛 Found a Bug?

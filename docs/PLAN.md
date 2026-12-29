@@ -1,5 +1,19 @@
 # Prompt Library upgrade: news, eBook, finder, RAG, OpenMausBot
 
+## Status (29 December 2026)
+
+| Part | State |
+|---|---|
+| PR 1: news and eBook | Merged |
+| A Data, B Finder, C Design | Built, in PR 2 |
+| D Dify knowledge files | Built, in PR 2. **To do: upload to Dify** with `docs/dify/SETUP.md`, then run its 15 test questions |
+| E OpenMausBot guide | Built, in PR 2. Free OpenRouter keys do plug in directly, according to its docs. Not tested with a live key |
+| F Admin prompts, fill-in boxes, safe use page, saved prompts, WhatsApp share | Built, in PR 2 |
+
+Changed from the plan below: 182 prompts (167 existing + 15 school admin). Prompt ids carry their language (`bm-mpt4-01`); old `#mpt4-01` links still work. Google AI Studio is left out of the free API table because its limits page could not be read. Impeccable's design rules were applied by hand, since its audit tool needs a separate download.
+
+The sections below are the original plan.
+
 ## Context
 
 Teachers struggle to find prompts: 165 or so prompts sit in 3 pages with 3 separate searches, below a big hero. The look is generic AI style (purple gradient hero, emoji headings, identical icon cards). The new BM eBook is in `docs/` but nothing links to it. Google's student offer is not mentioned, and reportedly closes **31 Dec 2026**.
