@@ -42,6 +42,10 @@ A free, open-source collection of 160+ ready-to-use AI prompts specifically desi
 5. Customize the bracketed [ ] fields
 6. Generate your content!
 
+### AI dalam Pengurusan Sekolah: Panduan Praktikal (Bahasa Melayu, free eBook)
+
+[Download the PDF](https://lerlerchan.github.io/Prompt-libraries-for-Malaysia-Educators/docs/AI_dalam_Pengurusan_Sekolah_Panduan_praktikal-v3_4.pdf).
+
 ### AI for Educators eBook
 
 [Read or download the AI for Educators eBook (PDF)](https://lerlerchan.github.io/Prompt-libraries-for-Malaysia-Educators/docs/AI_for_educators_ENG-v6.pdf).
