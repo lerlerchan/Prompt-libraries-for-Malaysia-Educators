@@ -6,7 +6,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { prompts } from './load-prompts.mjs';
-import { example, topics, ui } from './page-text.mjs';
+import { contact, example, invite, topics, ui } from './page-text.mjs';
 
 const path = name => fileURLToPath(new URL(`../${name}`, import.meta.url));
 const read = name => readFileSync(path(name), 'utf8');
@@ -58,6 +58,36 @@ function fill(html, name, content, file) {
 const topicList = (lang, prefix, skip) => `<ul class="topic-list">
 ${topics.filter(t => t !== skip).map(t => `                <li><a href="${prefix}${t.slug}${ui[lang].suffix}.html">${esc(t[lang].name)}</a> <span>${ui[lang].count(inTopic(t, lang).length)}</span></li>`).join('\n')}
             </ul>`;
+
+const mailto = ([subject, lines]) => `mailto:${contact}?subject=${encodeURIComponent(subject)}&amp;body=${encodeURIComponent(lines.join('\r\n'))}`;
+
+const inviteLine = (lang, home) => `<p class="invite-line">${invite[lang].short} <a href="${home}#contribute">${invite[lang].shortLink}</a></p>`;
+
+function inviteSection(lang) {
+    const v = invite[lang];
+    const rules = list => `<ul>\n${list.map(x => `                        <li>${x}</li>`).join('\n')}\n                    </ul>`;
+    return `    <section class="section" id="contribute">
+        <div class="container">
+            <h2>${v.heading}</h2>
+            <div class="two-col">
+                <div>
+                    <h3>${v.give}</h3>
+                    <p>${v.giveText}</p>
+                    ${rules(v.giveRules)}
+                    <p class="invite-action"><a class="btn btn-main" href="${mailto(v.giveMail)}">${v.giveButton}</a></p>
+                    <p><a href="https://github.com/lerlerchan/Prompt-libraries-for-Malaysia-Educators/blob/main/docs/CONTRIBUTING.md" target="_blank" rel="noopener">${v.github}</a>${v.guide}</p>
+                </div>
+                <div id="sponsor">
+                    <h3>${v.fund}</h3>
+                    <p>${v.fundText}</p>
+                    ${rules(v.fundRules)}
+                    <p class="invite-action"><a class="btn" href="${mailto(v.fundMail)}">${v.fundButton}</a></p>
+                    <p>${contact}</p>
+                </div>
+            </div>
+        </div>
+    </section>`;
+}
 
 // ---------- Topic pages ----------
 
@@ -138,6 +168,7 @@ ${headTags({ file, title: esc(text.title), description: esc(text.description), v
 ${list.map(p => promptHtml(p, t)).join('\n')}
             <h2 class="topic-more">${t.more}</h2>
             ${topicList(lang, '', topic)}
+            ${inviteLine(lang, `../${t.home}`)}
         </div>
     </main>
 
@@ -227,6 +258,7 @@ for (const name of pages) {
     const lang = LANGS.find(l => ui[l].home === name);
     if (lang) {
         html = fill(html, 'topics', finderSections(lang), file);
+        html = fill(html, 'invite', inviteSection(lang), file);
         html = html.replace(/(<span data-count>)\d+/, `$1${total}`);
     }
     write(file, html);
@@ -276,6 +308,7 @@ ${LANGS.map(l => `        <section lang="${ui[l].html}">
             <p>${frontText[l].line}</p>
             <a class="btn btn-main" href="src/${ui[l].home}">${frontText[l].go}</a>
             ${topicList(l, 'src/topics/')}
+            ${inviteLine(l, `src/${ui[l].home}`)}
         </section>`).join('\n')}
     </main>
 </body>
