@@ -197,6 +197,9 @@ src/
   skills.html               Offline tools
   references.html           Resources
 scripts/build-dify-kb.mjs   Builds the assistant's knowledge files
+scripts/build-pages.mjs     Builds src/topics/, index.html, sitemap.xml and head tags
+scripts/page-text.mjs       Text for those pages
+scripts/test-pages.mjs      Checks the built pages
 docs/dify/                  Knowledge files and Dify setup steps
 ```
 

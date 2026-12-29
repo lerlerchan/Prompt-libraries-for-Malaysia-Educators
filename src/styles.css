@@ -391,6 +391,39 @@ th { background: var(--green-tint); }
 
 .guide-callout.warn { background: var(--notice); border: 1px solid var(--notice-line); }
 
+/* Topic pages and front page */
+.topic-list { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 0 2.5rem; margin-top: 0.85rem; }
+
+.section .topic-list li, .topic-list li { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 48px; margin: 0; border-top: 1px solid var(--line); }
+
+.topic-list a { font-weight: 600; padding: 0.6rem 0; }
+
+.topic-list span { flex: none; color: var(--ink-soft); font-size: 0.875rem; }
+
+.topic-steps { max-width: 75ch; padding: 1rem 0; }
+
+.topic-page .prompt { padding: 1.5rem 0; }
+
+.topic-page h2 { font-size: 1.25rem; }
+
+.topic-page .prompt-full { max-height: none; max-width: 80ch; margin-top: 0.75rem; }
+
+.topic-page figure { margin-top: 1rem; max-width: 520px; }
+
+.topic-more { margin-top: 2rem; }
+
+.example-prompt { background: var(--sheet); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem 1.25rem; margin-top: 0.5rem; }
+
+.example-prompt mark { background: var(--notice); color: inherit; }
+
+.example-note { margin-top: 0.85rem; }
+
+#who p { margin-top: 0.6rem; }
+
+.front.container { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 2rem 3rem; padding-top: 2rem; padding-bottom: 3rem; }
+
+.front .btn { margin-top: 0.85rem; }
+
 /* Footer */
 .site-footer { background: var(--sheet); border-top: 1px solid var(--line); padding: 1.25rem 0; color: var(--ink-soft); }
 
