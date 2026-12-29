@@ -15,24 +15,26 @@ node scripts/build-dify-kb.mjs
 
 ## 1. Create the knowledge base
 
-Create a **new** knowledge base, so the old one stays as a backup.
+Create a **new** knowledge base, so the old one stays as a backup. Use the script:
 
-1. Dify > **Knowledge** > **Create Knowledge**. Upload all four files.
-2. Chunk mode: **General**
-   - Delimiter: `=====`
-   - Maximum chunk length: `4000`
-   - Chunk overlap: `0`
-   - Turn **off** "Delete all URLs and email addresses". The assistant needs the links.
-3. Press **Preview**. Each chunk must start with `Title:` and hold one whole prompt.
-4. Index method: **High Quality**, with an embedding model that supports Malay and Chinese, such as `bge-m3`.
-5. Retrieval: **Hybrid Search**. With a rerank model use Top K `6`. Without one, use weights of semantic `0.6` and keyword `0.4`.
-6. Leave the score threshold off at first. Turn it on later only if unrelated prompts appear.
+```bash
+read -r DIFY_EMAIL && read -rs DIFY_PASSWORD && export DIFY_EMAIL DIFY_PASSWORD
+python3 scripts/upload-dify-kb.py "Prompt Library v3"
+unset DIFY_EMAIL DIFY_PASSWORD
+```
 
-Setting names can differ slightly between Dify versions.
+It uploads the four files, puts each whole prompt in one chunk, adds search keywords and checks the result against the source files.
+
+**Do not upload the files by hand in Dify.** On this server that gives worse results:
+
+- The maximum chunk length is `1000`, not `4000`, so long prompts are split. The script joins them again.
+- Search is by keyword only (index method **Economical**). Without the extra keywords, some test questions fail.
+
+High Quality and Hybrid Search do not work on this server yet. Dify 1.19.0 needs Weaviate 1.27 or later, and the server has 1.19.0. After a Weaviate upgrade, an embedding model that supports Malay and Chinese, such as `bge-m3`, is also needed. Until then, a question worded very differently from the prompts can miss.
 
 ## 2. Connect it to the app
 
-1. Open the Prompt Library Assistant app. Remove the old knowledge base under **Knowledge** and add the new one.
+1. Open the Prompt Library Assistant app. Remove the old knowledge base under **Knowledge** and add the new one. Set Top K to `6` and leave the score threshold off.
 2. Replace the instructions with this:
 
 ```text
@@ -44,7 +46,7 @@ Rules
 3. Give at most 3 matches, best first. For each: title, one short line on when to use it, and the link.
 4. Prefer prompts written in the teacher's language. If a better match exists in another language, include it and say which language it is in.
 5. If the request is too broad, still give your best matches, then ask one short question about subject, year or exam.
-6. If nothing fits, say so. Suggest a task from this list: plan a lesson, make questions, mark and give feedback, write to parents, support special needs, manage the class, school admin, make visuals. Do not write a new prompt unless the teacher asks for one, and then say it is not from the library.
+6. If no prompt is made for what the teacher asked, say the library has no match and do not offer a near match or any link. Suggest a task from this list: plan a lesson, make questions, mark and give feedback, write to parents, support special needs, manage the class, school admin, make visuals. Do not write a new prompt unless the teacher asks for one, and then say it is not from the library.
 7. Show the full prompt text only when asked.
 8. If the teacher shares a pupil's name, IC number, marks or health details, ask them to remove these and do not repeat them.
 9. For prices, offers and dates, give the date the information was checked and tell the teacher to confirm on the official page.
@@ -52,7 +54,7 @@ Rules
 Keep answers under 120 words unless the teacher asks for the full prompt.
 ```
 
-3. Set the temperature to about `0.2`.
+3. Set the model to `qwen/qwen4-35b-a3b` (free on NVIDIA Build, through LiteLLM), the temperature to `0.2` and max tokens to `1200`. Free models can be withdrawn without notice: if the assistant stops answering, check the model first.
 4. Opening message:
 
 ```text
