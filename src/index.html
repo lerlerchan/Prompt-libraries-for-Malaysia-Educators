@@ -3,45 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Malaysian Teachers AI Prompt Library | 160+ Ready-to-Use Prompts</title>
-    <meta name="description" content="160+ free AI prompts (English, Bahasa Melayu, 中文) for Malaysian teachers - lesson planning, assessment, KSSR/KSSM curriculum, and more.">
+    <title>Free AI Prompts for Malaysian Teachers</title>
+    <meta name="description" content="Free AI prompts in English, Bahasa Melayu and Chinese for Malaysian teachers. Search by task, level and exam: RPH, KBAT, UASA, MPT4, IGCSE, parent letters and school admin.">
     <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-<body>
-    <!-- Header -->
-    <header class="header">
+<body data-lang="en" data-prompt-lang="all">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
         <div class="container">
-            <div class="header-content">
-                <div class="logo">
-                    <i class="fas fa-graduation-cap"></i>
-                    <h1>Malaysian Teachers Prompt Library</h1>
-                </div>
-                <nav class="nav">
-                    <a href="#home">Home</a>
-                    <a href="#categories">Prompts</a>
-                    <a href="#about">About</a>
-                    <div class="nav-dropdown">
-                        <a href="references.html">References ▾</a>
-                        <div class="nav-dropdown-menu">
-                            <a href="references.html">📚 Resources</a>
-                            <a href="skills.html">🛠️ Skills &amp; Tools</a>
-                            <a href="chatbot-guide.html">🤖 Build Your Chatbot</a>
-                        </div>
-                    </div>
-                    <a href="#contribute">Contribute</a>
-                    <div class="language-selector">
-                        <span class="lang-label">Language:</span>
-                        <a href="index.html" class="lang-btn active">English</a>
-                        <a href="malay.html" class="lang-btn">Bahasa</a>
-                        <a href="chinese.html" class="lang-btn">中文</a>
-                    </div>
-                </nav>
-            </div>
+            <a class="site-name" href="index.html">Malaysian Teachers Prompt Library</a>
+            <nav class="lang-nav" aria-label="Language">
+                <a href="index.html" lang="en" aria-current="true">English</a>
+                <a href="malay.html" lang="ms">Bahasa Melayu</a>
+                <a href="chinese.html" lang="zh-Hans">中文</a>
+            </nav>
+            <nav class="site-nav" aria-label="Main">
+                <a href="index.html" aria-current="page">Prompts</a>
+                <a href="index.html#ebook">Free eBook</a>
+                <a href="chatbot-guide.html">Build a chatbot</a>
+                <a href="openmausbot-guide.html">OpenMausBot</a>
+                <a href="safe-use.html">Safe use</a>
+                <a href="skills.html">Offline tools</a>
+                <a href="references.html">Resources</a>
+            </nav>
         </div>
     </header>
 
-    <!-- Notice strip -->
     <div class="notice-strip">
         <div class="container">
             <a href="#ebook">New free eBook: AI dalam Pengurusan Sekolah</a>
@@ -49,67 +37,57 @@
         </div>
     </div>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
+    <main id="main">
+    <section class="cover" id="categories">
         <div class="container">
-            <div class="hero-content">
-                <h2>🚀 160+ Free AI Prompts for Malaysian Teachers</h2>
-                <p class="hero-subtitle">Save time with AI prompts optimized for Malaysian education. Copy, paste, and use instantly with ChatGPT, Claude, Gemini, DeepSeek, Qwen, or any AI tool!</p>
-                <div class="language-cards">
-                    <a href="index.html" class="lang-card active">
-                        <h3>🇬🇧 English Prompts</h3>
-                        <p>For ChatGPT, Claude, Gemini</p>
-                    </a>
-                    <a href="malay.html" class="lang-card">
-                        <h3>🇲🇾 Prompt Bahasa</h3>
-                        <p>Untuk Gemini, ILMU, ChatGPT</p>
-                    </a>
-                    <a href="chinese.html" class="lang-card">
-                        <h3>🇨🇳 中文提示词</h3>
-                        <p>适用于 DeepSeek、Qwen、Kimi</p>
-                    </a>
-                </div>
-                <div class="hero-stats">
-                    <div class="stat">
-                        <span class="stat-number">160+</span>
-                        <span class="stat-label">Prompts (EN · BM · 中文)</span>
-                    </div>
-                    <div class="stat">
-                        <span class="stat-number">12</span>
-                        <span class="stat-label">Categories</span>
-                    </div>
-                    <div class="stat">
-                        <span class="stat-number">100%</span>
-                        <span class="stat-label">Free</span>
-                    </div>
-                </div>
-                <div class="hero-buttons">
-                    <a href="#categories" class="primary-btn">Browse Prompts</a>
-                    <a href="#about" class="secondary-btn">Learn More</a>
+            <div class="cover-label">
+                <h1>Find a prompt for your class</h1>
+                <p>Free AI prompts for KSSR, KSSM and IGCSE classrooms, in English, Bahasa Melayu and 中文. Copy one, fill in the blanks, and paste it into ChatGPT, Gemini, Claude or any AI tool.</p>
+                <form class="search" id="searchForm" role="search">
+                    <input type="search" id="searchInput" aria-label="Search prompts" placeholder="Try: RPH sains, karangan, rubric, 家长" autocomplete="off">
+                    <button type="submit" class="btn btn-main">Search prompts</button>
+                    <a class="btn" id="askAssistant" href="#" target="_blank" rel="noopener">Ask the assistant</a>
+                </form>
+                <div class="tasks" id="tasks"></div>
+                <div class="filters">
+                    <label>Language<select id="filter-lang"></select></label>
+                    <label>Level<select id="filter-level"></select></label>
+                    <label>Exam<select id="filter-exam"></select></label>
+                    <label class="check"><input type="checkbox" id="filter-saved"> Saved only</label>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- New eBook -->
-    <section class="ebook-feature" id="ebook">
-        <div class="container ebook-layout">
-            <a href="../docs/AI_dalam_Pengurusan_Sekolah_Panduan_praktikal-v3_4.pdf" target="_blank" rel="noopener" class="ebook-cover"><img src="../assets/ebook-pengurusan-sekolah.jpg" width="480" height="720" alt="Cover of the eBook AI Dalam Pengurusan Sekolah: Panduan Praktikal"></a>
+    <div class="container finder-body">
+        <section id="prompts" aria-labelledby="resultCount">
+            <div class="results-head">
+                <h2 id="resultCount" aria-live="polite">Prompts</h2>
+                <button type="button" class="btn btn-quiet" id="clearFilters" hidden></button>
+            </div>
+            <p class="partial-note" id="partialNote" hidden></p>
+            <noscript><p>JavaScript is needed to search. You can also read the prompts on <a href="https://github.com/lerlerchan/Prompt-libraries-for-Malaysia-Educators/tree/main/docs/dify">GitHub</a>.</p></noscript>
+            <ul class="results" id="results"></ul>
+            <p class="empty-state" id="emptyState" hidden></p>
+            <button type="button" class="btn show-more" id="showMore" hidden>Show more</button>
+        </section>
+
+        <aside class="ebook" id="ebook">
+            <a href="../docs/AI_dalam_Pengurusan_Sekolah_Panduan_praktikal-v3_4.pdf" target="_blank" rel="noopener" class="ebook-cover"><img src="../assets/ebook-pengurusan-sekolah.jpg" width="480" height="720" alt="Cover of the eBook AI Dalam Pengurusan Sekolah"></a>
             <div>
-                <p class="ebook-kicker">New free eBook, in Bahasa Melayu</p>
                 <h2 lang="ms">AI dalam Pengurusan Sekolah: Panduan Praktikal</h2>
-                <p>A practical guide for teachers and school administrators: meeting minutes, reports, document management, teaching materials and assessment with AI. 62 pages, published by Southern University College, 2026.</p>
-                <p class="ebook-actions">
-                    <a class="ebook-download" href="../docs/AI_dalam_Pengurusan_Sekolah_Panduan_praktikal-v3_4.pdf" download>Download free (PDF, 8.4 MB)</a>
-                    <a href="../docs/AI_dalam_Pengurusan_Sekolah_Panduan_praktikal-v3_4.pdf" target="_blank" rel="noopener">Read online</a>
-                </p>
-                <p class="ebook-meta">e-ISBN 978-983-2453-93-2 · <a href="../docs/AI_for_educators_ENG-v6.pdf" target="_blank" rel="noopener">AI for Educators, the English eBook (PDF)</a></p>
+                <p>New and free, in Bahasa Melayu: meeting minutes, reports, documents, teaching materials and assessment with AI. 62 pages, Southern University College, 2026.</p>
+                <a class="btn btn-main" href="../docs/AI_dalam_Pengurusan_Sekolah_Panduan_praktikal-v3_4.pdf" download>Download free (PDF, 8.4 MB)</a>
+                <ul class="ebook-links">
+                    <li><a href="../docs/AI_dalam_Pengurusan_Sekolah_Panduan_praktikal-v3_4.pdf" target="_blank" rel="noopener">Read online</a></li>
+                    <li><a href="../docs/AI_for_educators_ENG-v6.pdf" target="_blank" rel="noopener">English eBook: AI for Educators</a></li>
+                </ul>
+                <p class="ebook-meta">e-ISBN 978-983-2453-93-2</p>
             </div>
-        </div>
-    </section>
+        </aside>
+    </div>
 
-    <!-- Gemini news -->
-    <section class="news-section" id="gemini-news">
+    <section class="section" id="gemini-news">
         <div class="container">
             <h2>Gemini in Malaysia: what teachers and students pay</h2>
             <p class="news-date">Checked 29 December 2026</p>
@@ -145,93 +123,24 @@
         });
     </script>
 
-    <!-- Search Section -->
-    <section class="search-section">
+    <section class="section" id="about">
         <div class="container">
-            <div class="search-box">
-                <i class="fas fa-search"></i>
-                <input type="text" id="searchInput" placeholder="Search prompts... (e.g., 'Bahasa Melayu', 'HOTS', 'Assessment')">
-            </div>
-            <div class="filter-buttons" id="filterButtons">
-                <button class="filter-btn active" data-category="all">All</button>
-            </div>
+            <h2>How to use a prompt</h2>
+            <ol>
+                <li>Search, or pick a task such as "Make questions".</li>
+                <li>Open the prompt and fill in your subject, topic and year.</li>
+                <li>Copy it and paste it into your AI tool.</li>
+                <li>Check the result against the DSKP or syllabus before you use it. See <a href="safe-use.html">safe use</a>.</li>
+            </ol>
         </div>
     </section>
 
-    <!-- Main Content -->
-    <main class="main-content" id="categories">
+    <section class="section" id="notebooklm">
         <div class="container">
-            <!-- Notification -->
-            <div class="notification" id="notification">
-                <i class="fas fa-check-circle"></i>
-                <span>Prompt copied to clipboard!</span>
-            </div>
-
-            <!-- Prompts will be dynamically inserted here -->
-            <div id="promptsContainer"></div>
-        </div>
-    </main>
-
-    <!-- About Section -->
-    <section class="about-section" id="about">
-        <div class="container">
-            <h2>About This Library</h2>
-            <div class="about-content">
-                <div class="about-card">
-                    <i class="fas fa-lightbulb"></i>
-                    <h3>Made for Malaysia</h3>
-                    <p>All prompts are tailored to Malaysian education context, KSSR/KSSM/UEC curriculum, and multilingual needs (English, 中文, Bahasa Melayu).</p>
-                </div>
-                <div class="about-card">
-                    <i class="fas fa-copy"></i>
-                    <h3>Easy to Use</h3>
-                    <p>Click the copy button and paste directly into ChatGPT, Claude, Gemini, or any AI tool you use. No modifications needed!</p>
-                </div>
-                <div class="about-card">
-                    <i class="fas fa-heart"></i>
-                    <h3>Open Source</h3>
-                    <p>Contribute your own prompts via GitHub. Let's share knowledge and grow together as educators!</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- How to Use Section -->
-    <section class="howto-section">
-        <div class="container">
-            <h2>How to Use These Prompts</h2>
-            <div class="steps">
-                <div class="step">
-                    <div class="step-number">1</div>
-                    <h3>Browse & Search</h3>
-                    <p>Find the perfect prompt using categories or search function</p>
-                </div>
-                <div class="step">
-                    <div class="step-number">2</div>
-                    <h3>Click Copy</h3>
-                    <p>Click the copy button to save the prompt to your clipboard</p>
-                </div>
-                <div class="step">
-                    <div class="step-number">3</div>
-                    <h3>Paste & Customize</h3>
-                    <p>Paste into your AI tool and customize the bracketed [ ] fields</p>
-                </div>
-                <div class="step">
-                    <div class="step-number">4</div>
-                    <h3>Generate & Use</h3>
-                    <p>Let AI create your content and adapt it to your needs</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- NotebookLM Workflow Section -->
-    <section class="workflow-section">
-        <div class="container">
-            <h2>5-step NotebookLM Workflow</h2>
-            <p class="workflow-intro">Use this five-step flow to move from concept understanding to deeper reflection and revision with NotebookLM.</p>
-            <div class="workflow-table-wrapper">
-                <table class="workflow-table">
+            <h2>Five NotebookLM prompts for studying a topic</h2>
+            <p>Upload your sources to NotebookLM, then use these in order, from first understanding to revision.</p>
+            <div class="table-wrap" tabindex="0" role="region" aria-label="NotebookLM prompts">
+                <table>
                     <thead>
                         <tr>
                             <th scope="col">Step</th>
@@ -243,35 +152,35 @@
                     </thead>
                     <tbody>
                         <tr>
-                            <td><span class="workflow-step-number">1</span></td>
+                            <td>1</td>
                             <td>Mental Models</td>
                             <td>“What are the 5 core mental models that every expert in this field shares?”</td>
                             <td>Understand first principles and expert thinking instead of surface facts.</td>
                             <td>Help teachers design lessons that focus on conceptual understanding, not memorization.</td>
                         </tr>
                         <tr>
-                            <td><span class="workflow-step-number">2</span></td>
+                            <td>2</td>
                             <td>Expert Disagreement</td>
                             <td>“Now show me the 3 places where experts in this field fundamentally disagree, and what each side’s strongest argument is.”</td>
                             <td>Reveal nuance, gray areas, and debates in the field.</td>
                             <td>Use for critical thinking, debates, ethics discussions, or higher-order exam questions.</td>
                         </tr>
                         <tr>
-                            <td><span class="workflow-step-number">3</span></td>
+                            <td>3</td>
                             <td>ELI5 for Complexity</td>
                             <td>“Identify the 3 most difficult concepts in these sources and explain them to me using a simple analogy from a completely different field (like sports or cooking).”</td>
                             <td>Translate complex ideas into intuitive understanding.</td>
                             <td>Generate teaching analogies and explanations suitable for weaker students or beginners.</td>
                         </tr>
                         <tr>
-                            <td><span class="workflow-step-number">4</span></td>
+                            <td>4</td>
                             <td>Blindspot</td>
                             <td>“Based on all the uploaded documents, what is a common mistake or misconception that beginners make when learning this subject?”</td>
                             <td>Prevent common learning mistakes and misunderstandings.</td>
                             <td>Help teachers anticipate misconceptions and design better scaffolding.</td>
                         </tr>
                         <tr>
-                            <td><span class="workflow-step-number">5</span></td>
+                            <td>5</td>
                             <td>Deep Dive Audio</td>
                             <td>Generate the NotebookLM Audio Overview (AI Podcast)</td>
                             <td>Reinforce learning through discussion-style listening.</td>
@@ -283,81 +192,31 @@
         </div>
     </section>
 
-    <!-- References Section -->
-    <section class="about-section" style="background: var(--bg-color);">
+    <section class="section" id="contribute">
         <div class="container">
-            <h2>📚 Helpful Resources</h2>
-            <div class="about-content">
-                <div class="about-card">
-                    <i class="fas fa-book-open"></i>
-                    <h3>Curated References</h3>
-                    <p>Discover our collection of Malaysian teacher communities, educational websites, and learning resources. Connect with fellow educators and access quality materials.</p>
-                    <a href="references.html" class="primary-btn" style="display: inline-block; margin-top: 1rem;">View All References</a>
-                </div>
-                <div class="about-card">
-                    <i class="fas fa-file-pdf"></i>
-                    <h3>AI for Educators eBook</h3>
-                    <p>Read or download the AI for Educators eBook as a PDF.</p>
-                    <a href="../docs/AI_for_educators_ENG-v6.pdf" class="primary-btn" style="display: inline-block; margin-top: 1rem;" target="_blank" rel="noopener">Open eBook PDF</a>
-                </div>
-            </div>
+            <h2>Contribute a prompt</h2>
+            <p>Have a prompt that works in your class? Share it on GitHub so other teachers can use it. Any subject and level is welcome, including marking helpers, parent letters and admin work.</p>
+            <p><a href="https://github.com/lerlerchan/Prompt-libraries-for-Malaysia-Educators/blob/main/docs/CONTRIBUTING.md" target="_blank" rel="noopener">How to contribute</a></p>
         </div>
     </section>
+    </main>
 
-    <!-- Contribute Section -->
-    <section class="contribute-section" id="contribute">
-        <div class="container">
-            <h2>Contribute Your Prompts</h2>
-            <p>Have a great prompt to share? Contribute via GitHub and help fellow teachers!</p>
-            <div class="github-buttons">
-                <a href="https://github.com/lerlerchan/Prompt-libraries-for-Malaysia-Educators" class="cta-button" target="_blank">
-                    <i class="fab fa-github"></i> Contribute on GitHub
-                </a>
-                <a class="github-button" href="https://github.com/lerlerchan/Prompt-libraries-for-Malaysia-Educators" data-color-scheme="no-preference: light; light: light; dark: dark;" data-icon="octicon-star" data-size="large" data-show-count="true" aria-label="Star lerlerchan/Prompt-libraries-for-Malaysia-Educators on GitHub">Star</a>
-            </div>
-            <div class="contribute-info">
-                <p><strong>What to contribute:</strong></p>
-                <ul>
-                    <li>Prompts that worked well for you in teaching</li>
-                    <li>Subject-specific prompts (any level)</li>
-                    <li>Assessment and grading helpers</li>
-                    <li>Parent communication templates</li>
-                    <li>Administrative task automation</li>
-                </ul>
-            </div>
-        </div>
-    </section>
+    <div class="notification" id="notification" role="status"></div>
 
-    <!-- Footer -->
-    <footer class="footer">
+    <footer class="site-footer">
         <div class="container">
-            <div class="footer-content">
-                <div class="footer-left">
-                    <p>&copy; 2025 Malaysian Teachers Prompt Library</p>
-                    <p class="footer-note">Built with ❤️ for Malaysian educators</p>
-                </div>
-                <div class="footer-right">
-                    <a href="https://github.com/lerlerchan/Prompt-libraries-for-Malaysia-Educators" target="_blank">
-                        <i class="fab fa-github"></i> Open Source on GitHub
-                    </a>
-                    <span class="separator">|</span>
-                    <a href="#contribute">Contribute</a>
-                    <span class="separator">|</span>
-                    <a href="references.html">References</a>
-                    <span class="separator">|</span>
-                    <a href="mailto:lkchan@sc.edu.my">Contact</a>
-                </div>
-            </div>
+            <p>&copy; 2026 Malaysian Teachers Prompt Library</p>
+            <nav aria-label="Footer">
+                <a href="index.html#contribute">Contribute a prompt</a>
+                <a href="https://github.com/lerlerchan/Prompt-libraries-for-Malaysia-Educators" target="_blank" rel="noopener">Source on GitHub</a>
+                <a href="mailto:lkchan@sc.edu.my">Contact</a>
+            </nav>
         </div>
     </footer>
-
+    <script src="synonyms.js"></script>
     <script src="prompts-data.js"></script>
+    <script src="prompts-data-bm.js"></script>
+    <script src="prompts-data-zh.js"></script>
     <script src="script.js"></script>
-    <script async defer src="https://buttons.github.io/buttons.js"></script>
-    <!-- Dify chatbot (Prompt Library Assistant) -->
-    <script>
-      window.difyChatbotConfig = { token: 'pMl8JnS8DPEkuGiK', baseUrl: 'https://dify-shnm.srv2011039.hstgr.cloud' };
-    </script>
-    <script src="https://dify-shnm.srv2011039.hstgr.cloud/embed.min.js" id="pMl8JnS8DPEkuGiK" defer></script>
 </body>
 </html>
