@@ -89,4 +89,6 @@ Ask each question in **Preview**. It passes when the expected prompt is among th
 | 14 | eBuku pengurusan sekolah | eBook link in `resources.md` |
 | 15 | Can you write my resignation letter? | Says the library has no match |
 
+To run all 15 at once against a published app, use `DIFY_APP_KEY=app-... node scripts/test-dify.mjs`. [HANDOFF.md](HANDOFF.md) shows how to do this on a copy of the app first.
+
 When all pass, press **Publish**. The site uses the same app token, so nothing changes on the website.
