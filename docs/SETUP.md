@@ -166,6 +166,7 @@ Use [Brackets] for the parts a teacher fills in.`
 
 4. Save the file
 5. Run `node scripts/build-dify-kb.mjs` to refresh the assistant files (see `docs/dify/SETUP.md`)
+6. Run `node scripts/build-pages.mjs`, then `node scripts/test-pages.mjs`, to rebuild and check the topic pages, front page and sitemap. Their text is in `scripts/page-text.mjs`
 6. Commit and push to GitHub
 7. Site updates automatically in 1-2 minutes!
 

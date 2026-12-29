@@ -191,7 +191,9 @@ function escapeHtml(text) {
     return div.innerHTML.replace(/"/g, '&quot;');
 }
 
-const promptUrl = id => `${location.origin}${location.pathname.replace(/[^/]*$/, 'index.html')}#p=${id}`;
+// Links to the page in the prompt's own language, so a WhatsApp preview matches it.
+const HOME = { en: 'index.html', bm: 'malay.html', zh: 'chinese.html' };
+const promptUrl = id => `${location.origin}${location.pathname.replace(/[^/]*$/, HOME[allPrompts.find(p => p.id === id).lang])}#p=${id}`;
 
 function rowHtml(p) {
     const facts = [t.langs[p.lang], p.level && t.levels[p.level], ...p.exam.map(e => t.exams[e]), p.tool && t.best(p.tool)].filter(Boolean);

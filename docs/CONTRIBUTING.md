@@ -78,7 +78,8 @@ git checkout -b add-new-prompt-name
 
 4. **Commit and Push**
 ```bash
-git add src/prompts-data*.js
+node scripts/build-pages.mjs && node scripts/test-pages.mjs
+git add src index.html sitemap.xml
 git commit -m "Add: [Prompt Name] for [Subject/Category]"
 git push origin add-new-prompt-name
 ```
