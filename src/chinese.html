@@ -40,6 +40,14 @@
         </div>
     </header>
 
+    <!-- Notice strip -->
+    <div class="notice-strip">
+        <div class="container">
+            <a href="#ebook">全新免费电子书：AI dalam Pengurusan Sekolah</a>
+            <a href="#gemini-news" data-expires="2027-01-01T00:00:00+08:00">大学生：12 月 31 日前领取免费 Gemini</a>
+        </div>
+    </div>
+
     <!-- Hero Section -->
     <section class="hero">
         <div class="container">
@@ -49,6 +57,60 @@
             </div>
         </div>
     </section>
+
+    <!-- New eBook -->
+    <section class="ebook-feature" id="ebook">
+        <div class="container ebook-layout">
+            <a href="../docs/AI_dalam_Pengurusan_Sekolah_Panduan_praktikal-v3_4.pdf" target="_blank" rel="noopener" class="ebook-cover"><img src="../assets/ebook-pengurusan-sekolah.jpg" width="480" height="720" alt="电子书 AI Dalam Pengurusan Sekolah: Panduan Praktikal 封面"></a>
+            <div>
+                <p class="ebook-kicker">全新免费电子书（马来文）</p>
+                <h2 lang="ms">AI dalam Pengurusan Sekolah: Panduan Praktikal</h2>
+                <p>写给教师和学校行政人员的实用指南：用 AI 处理会议记录、报告、文件管理、教材和评估。共 62 页，南方大学学院 2026 年出版。</p>
+                <p class="ebook-actions">
+                    <a class="ebook-download" href="../docs/AI_dalam_Pengurusan_Sekolah_Panduan_praktikal-v3_4.pdf" download>免费下载（PDF，8.4 MB）</a>
+                    <a href="../docs/AI_dalam_Pengurusan_Sekolah_Panduan_praktikal-v3_4.pdf" target="_blank" rel="noopener">在线阅读</a>
+                </p>
+                <p class="ebook-meta">e-ISBN 978-983-2453-93-2 · <a href="../docs/AI_for_educators_ENG-v6.pdf" target="_blank" rel="noopener">AI for Educators 英文电子书（PDF）</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gemini news -->
+    <section class="news-section" id="gemini-news">
+        <div class="container">
+            <h2>Gemini 在马来西亚：教师和学生要付多少</h2>
+            <p class="news-date">2026 年 12 月 29 日核对</p>
+            <div class="news-offer" data-expires="2027-01-01T00:00:00+08:00">
+                <h3>大学生：免费使用 Google AI Plus 12 个月</h3>
+                <p>须在 <strong>2026 年 12 月 31 日</strong>或之前领取。使用个人 Google 账号，并通过 SheerID 验证学生身份。Google 会要求填写付款方式；12 个月后若未取消，将按月收费（目前 RM23.99）。</p>
+                <p><a href="https://gemini.google.com/students" target="_blank" rel="noopener">前往 gemini.google.com/students 领取</a> · <a href="https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai/" target="_blank" rel="noopener">Google 公告</a></p>
+            </div>
+            <dl class="news-list">
+                <div class="news-row">
+                    <dt>中小学教师</dt>
+                    <dd>教育部已在学校启用 Gemini for Education。请向学校管理员查询如何用 DELIMa 账号使用。付费方案方面，我们没有找到教师专属价格。 <a href="https://blog.google/intl/en-my/company-news/outreach-initiatives/bringing-the-google-ai-educator-series-to-malaysia/" target="_blank" rel="noopener">来源：Google</a></dd>
+                </div>
+                <div class="news-row">
+                    <dt>免费教师培训</dt>
+                    <dd>Google AI Educator Series：每课 15 至 45 分钟，自定进度，适合中小学教师和大学讲师。 <a href="https://edu.google.com/intl/ALL_my/learning-center/google-ai-educator-series/" target="_blank" rel="noopener">打开培训</a></dd>
+                </div>
+                <div class="news-row">
+                    <dt>公立大学</dt>
+                    <dd>全部 20 所公立大学的教职员和学生都可使用 Gemini for Education，请用大学账号登录。 <a href="https://blog.google/company-news/inside-google/around-the-globe/google-asia/gemini-malaysia-universities/" target="_blank" rel="noopener">来源：Google</a></dd>
+                </div>
+                <div class="news-row">
+                    <dt>自费使用</dt>
+                    <dd>Gemini 基本版免费。Google AI Plus 每月 RM23.99，AI Pro 每月 RM97.99。 <a href="https://gemini.google/my/subscriptions/?hl=en" target="_blank" rel="noopener">Google 价格页面</a></dd>
+                </div>
+            </dl>
+        </div>
+    </section>
+    <script>
+        // Hide dated offers once they expire (Malaysia time)
+        document.querySelectorAll('[data-expires]').forEach(el => {
+            el.hidden = Date.now() >= Date.parse(el.dataset.expires);
+        });
+    </script>
 
     <!-- Breadcrumb -->
     <div class="container">

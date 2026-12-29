@@ -40,6 +40,14 @@
         </div>
     </header>
 
+    <!-- Notice strip -->
+    <div class="notice-strip">
+        <div class="container">
+            <a href="#ebook">eBuku percuma baharu: AI dalam Pengurusan Sekolah</a>
+            <a href="#gemini-news" data-expires="2027-01-01T00:00:00+08:00">Pelajar universiti: tebus Gemini percuma sebelum 1 Januari</a>
+        </div>
+    </div>
+
     <!-- Hero Section -->
     <section class="hero">
         <div class="container">
@@ -49,6 +57,60 @@
             </div>
         </div>
     </section>
+
+    <!-- New eBook -->
+    <section class="ebook-feature" id="ebook">
+        <div class="container ebook-layout">
+            <a href="../docs/AI_dalam_Pengurusan_Sekolah_Panduan_praktikal-v3_4.pdf" target="_blank" rel="noopener" class="ebook-cover"><img src="../assets/ebook-pengurusan-sekolah.jpg" width="480" height="720" alt="Kulit eBuku AI Dalam Pengurusan Sekolah: Panduan Praktikal"></a>
+            <div>
+                <p class="ebook-kicker">eBuku baharu, percuma</p>
+                <h2 lang="ms">AI dalam Pengurusan Sekolah: Panduan Praktikal</h2>
+                <p>Panduan praktikal untuk guru dan pentadbir sekolah: minit mesyuarat, laporan, pengurusan dokumen, bahan pengajaran dan pentaksiran dengan AI. 62 halaman, terbitan Kolej Universiti Selatan, 2026.</p>
+                <p class="ebook-actions">
+                    <a class="ebook-download" href="../docs/AI_dalam_Pengurusan_Sekolah_Panduan_praktikal-v3_4.pdf" download>Muat turun percuma (PDF, 8.4 MB)</a>
+                    <a href="../docs/AI_dalam_Pengurusan_Sekolah_Panduan_praktikal-v3_4.pdf" target="_blank" rel="noopener">Baca dalam talian</a>
+                </p>
+                <p class="ebook-meta">e-ISBN 978-983-2453-93-2 · <a href="../docs/AI_for_educators_ENG-v6.pdf" target="_blank" rel="noopener">AI for Educators, eBuku bahasa Inggeris (PDF)</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gemini news -->
+    <section class="news-section" id="gemini-news">
+        <div class="container">
+            <h2>Gemini di Malaysia: berapa guru dan pelajar perlu bayar</h2>
+            <p class="news-date">Disemak 29 Disember 2026</p>
+            <div class="news-offer" data-expires="2027-01-01T00:00:00+08:00">
+                <h3>Pelajar universiti: Google AI Plus percuma selama 12 bulan</h3>
+                <p>Tebus sebelum atau pada <strong>31 Disember 2026</strong>. Guna akaun Google peribadi dan sahkan status pelajar melalui SheerID. Google meminta kaedah pembayaran dan akan mengenakan harga bulanan (kini RM23.99) selepas 12 bulan jika anda tidak membatalkannya.</p>
+                <p><a href="https://gemini.google.com/students" target="_blank" rel="noopener">Tebus di gemini.google.com/students</a> · <a href="https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai/" target="_blank" rel="noopener">Pengumuman Google</a></p>
+            </div>
+            <dl class="news-list">
+                <div class="news-row">
+                    <dt>Guru sekolah</dt>
+                    <dd>KPM telah membolehkan Gemini for Education di sekolah. Tanya pentadbir sekolah tentang akses dengan akaun DELIMa anda. Kami tidak menemui harga khas untuk guru bagi pelan berbayar. <a href="https://blog.google/intl/en-my/company-news/outreach-initiatives/bringing-the-google-ai-educator-series-to-malaysia/" target="_blank" rel="noopener">Sumber: Google</a></dd>
+                </div>
+                <div class="news-row">
+                    <dt>Latihan guru percuma</dt>
+                    <dd>Google AI Educator Series: pelajaran 15 hingga 45 minit mengikut kadar sendiri untuk guru dan pensyarah. <a href="https://edu.google.com/intl/ALL_my/learning-center/google-ai-educator-series/" target="_blank" rel="noopener">Buka latihan</a></dd>
+                </div>
+                <div class="news-row">
+                    <dt>Universiti awam</dt>
+                    <dd>Semua 20 universiti awam mempunyai Gemini for Education untuk staf dan pelajar. Log masuk dengan akaun universiti. <a href="https://blog.google/company-news/inside-google/around-the-globe/google-asia/gemini-malaysia-universities/" target="_blank" rel="noopener">Sumber: Google</a></dd>
+                </div>
+                <div class="news-row">
+                    <dt>Bayar sendiri</dt>
+                    <dd>Gemini asas adalah percuma. Google AI Plus RM23.99 sebulan dan AI Pro RM97.99 sebulan. <a href="https://gemini.google/my/subscriptions/?hl=en" target="_blank" rel="noopener">Halaman harga Google</a></dd>
+                </div>
+            </dl>
+        </div>
+    </section>
+    <script>
+        // Hide dated offers once they expire (Malaysia time)
+        document.querySelectorAll('[data-expires]').forEach(el => {
+            el.hidden = Date.now() >= Date.parse(el.dataset.expires);
+        });
+    </script>
 
     <!-- Breadcrumb -->
     <div class="container">
