@@ -1,0 +1,40 @@
+# Malaysian Teachers Prompt Library
+
+> 182 free, copy-and-paste AI prompts for teachers in Malaysia, in English,
+> Bahasa Melayu and Chinese. No sign-up. MIT licence. An independent project,
+> not an official Ministry of Education (KPM) website.
+
+## Finder
+- [English](https://prompts.alirannuvesta.com/src/index.html)
+- [Bahasa Melayu](https://prompts.alirannuvesta.com/src/malay.html)
+- [Chinese](https://prompts.alirannuvesta.com/src/chinese.html)
+
+## Topics: English
+- [Lesson plans](https://prompts.alirannuvesta.com/src/topics/lesson-plans.html): Free AI prompts for Malaysian teachers: KSSR and KSSM lesson plans, science, maths, English and class activities. Copy and use.
+- [Questions and marking](https://prompts.alirannuvesta.com/src/topics/questions-marking.html): Free AI prompts for Malaysian teachers: HOTS (KBAT) questions, rubrics, reading comprehension and report comments. Copy and use.
+- [UASA](https://prompts.alirannuvesta.com/src/topics/uasa.html): Free AI prompts for UASA in Malaysian schools: item specification tables, original questions, marking schemes and follow-up.
+- [MPT4](https://prompts.alirannuvesta.com/src/topics/mpt4.html): Free AI prompts for Matriks Pembelajaran Tahun 4: teacher briefings, literacy and numeracy activities, early support and parent letters.
+- [IGCSE](https://prompts.alirannuvesta.com/src/topics/igcse.html): Free AI prompts for IGCSE teachers in Malaysia: syllabus planning, misconceptions, original assessments, marking and revision.
+- [School admin](https://prompts.alirannuvesta.com/src/topics/school-admin.html): Free AI prompts for school admin in Malaysia: meeting minutes, one page reports (OPR), official letters, calendars and proposals.
+- [Class, parents, support and visuals](https://prompts.alirannuvesta.com/src/topics/class-parents-support.html): Free AI prompts for Malaysian teachers: parent letters, classroom rules, special education support and infographics.
+
+## Topics: Bahasa Melayu
+- [RPH dan rancangan pengajaran](https://prompts.alirannuvesta.com/src/topics/lesson-plans-malay.html): Prompt AI percuma untuk guru Malaysia: RPH, rancangan unit, karangan, tatabahasa, KOMSAS dan aktiviti KBAT. Salin dan guna.
+- [Soalan dan pemarkahan](https://prompts.alirannuvesta.com/src/topics/questions-marking-malay.html): Prompt AI percuma untuk guru Malaysia: soalan KBAT, pentaksiran formatif, rubrik, skema jawapan dan analisis kesilapan murid.
+- [UASA](https://prompts.alirannuvesta.com/src/topics/uasa-malay.html): Prompt AI percuma untuk Ujian Akhir Sesi Akademik: Jadual Spesifikasi Item, soalan asli, skema pemarkahan dan tindakan susulan.
+- [MPT4](https://prompts.alirannuvesta.com/src/topics/mpt4-malay.html): Prompt AI percuma untuk Matriks Pembelajaran Tahun 4: taklimat guru, aktiviti literasi dan numerasi, intervensi awal dan surat ibu bapa.
+- [IGCSE](https://prompts.alirannuvesta.com/src/topics/igcse-malay.html): Prompt AI percuma untuk guru IGCSE di Malaysia: urutan pengajaran, salah faham, tugasan asli, pemarkahan dan ulang kaji.
+- [Pengurusan sekolah](https://prompts.alirannuvesta.com/src/topics/school-admin-malay.html): Prompt AI percuma untuk pengurusan sekolah: minit mesyuarat, One Page Report (OPR), surat rasmi, takwim dan kertas kerja.
+- [Kelas, ibu bapa, sokongan dan visual](https://prompts.alirannuvesta.com/src/topics/class-parents-support-malay.html): Prompt AI percuma untuk guru Malaysia: panduan ibu bapa, pengurusan kelas, strategi pemulihan dan infografik.
+
+## Topics: 中文
+- [教案与备课](https://prompts.alirannuvesta.com/src/topics/lesson-plans-chinese.html): 给马来西亚华小和独中教师的免费 AI 提示词：每日教案、单元设计、课堂活动、双语教材和数理教学。复制即用。
+- [出题与批改](https://prompts.alirannuvesta.com/src/topics/questions-marking-chinese.html): 给马来西亚教师的免费 AI 提示词：试卷命题、试题库、评分量规、答案详解和错题分析。复制即用。
+- [UASA](https://prompts.alirannuvesta.com/src/topics/uasa-chinese.html): 给马来西亚教师的免费 UASA 提示词：题目规格表、原创题目、评分标准和考后跟进。复制即用。
+- [MPT4](https://prompts.alirannuvesta.com/src/topics/mpt4-chinese.html): 给马来西亚四年级教师的免费 MPT4 提示词：教师简报、读写与计算活动、早期干预和家长说明。
+- [IGCSE](https://prompts.alirannuvesta.com/src/topics/igcse-chinese.html): 给马来西亚 IGCSE 教师的免费 AI 提示词：教学顺序、常见误解、原创评估、评分和复习。复制即用。
+- [学校行政](https://prompts.alirannuvesta.com/src/topics/school-admin-chinese.html): 给马来西亚学校的免费行政提示词：会议记录、一页报告（OPR）、学校公函、校历和活动计划书。
+- [班级、学习支援与图像](https://prompts.alirannuvesta.com/src/topics/class-parents-support-chinese.html): 给马来西亚教师的免费 AI 提示词：课堂常规、差异化教学、学习困难支援和信息图。复制即用。
+
+## Guidance
+- [Using AI safely at school](https://prompts.alirannuvesta.com/src/safe-use.html)
