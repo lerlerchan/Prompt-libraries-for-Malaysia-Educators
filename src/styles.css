@@ -96,6 +96,9 @@ code { font-family: Consolas, Menlo, monospace; font-size: 0.92em; background: #
 
 .site-nav, .lang-nav { display: flex; flex-wrap: wrap; gap: 0 1.1rem; }
 
+/* Own row in every language: short Chinese labels would otherwise join the language links */
+.site-nav { width: 100%; }
+
 .site-nav a, .lang-nav a { color: var(--ink-soft); text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
 
 .site-nav a:hover, .lang-nav a:hover { color: var(--green); text-decoration: underline; }
@@ -455,7 +458,7 @@ th { background: var(--green-tint); }
 @media (max-width: 600px) {
     .container { padding: 0 16px; }
 
-    .site-nav, .lang-nav { width: 100%; }
+    .lang-nav { width: 100%; }
 
     .site-name { padding-bottom: 0; }
 
